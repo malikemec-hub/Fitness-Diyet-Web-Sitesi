@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<!-- saved from url=(0051)file:///C:/Users/malik/Downloads/deneme3%20(2).html -->
+<html lang="tr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MS GYM – Gym hareketleri rehberi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./index_files/css2" rel="stylesheet">
+<style>
+:root{--bg:#F3F5F8;--surface:#FFFFFF;--ink:#0B1B2B;--mute:#566475;--line:#D3DAE3;--accent:#D9480F;--on-accent:#FFFFFF;--chalk:#F5B700;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1118;--surface:#131C26;--ink:#E9EEF3;--mute:#98A6B5;--line:#263341;--accent:#FF7A45;--on-accent:#1A0B04;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B1118;--surface:#131C26;--ink:#E9EEF3;--mute:#98A6B5;--line:#263341;--accent:#FF7A45;--on-accent:#1A0B04;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1rem;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;padding:18px 0;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:1.35rem;letter-spacing:.01em}
+.brand i{display:inline-block;width:34px;height:10px;background:var(--ink);border-radius:2px;position:relative}
+.brand i::before,.brand i::after{content:"";position:absolute;top:-6px;width:6px;height:22px;background:var(--accent);border-radius:2px}
+.brand i::before{left:-3px}.brand i::after{right:-3px}
+h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:clamp(3rem,13vw,6.2rem);line-height:.92;letter-spacing:-.01em;margin:22px 0 14px;max-width:11ch}
+.lead{color:var(--mute);max-width:46ch;margin:0 0 26px;font-size:1.08rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px;margin:0 0 20px}
+.tile{font:inherit;text-align:left;cursor:pointer;background:var(--surface);color:var(--ink);border:1.5px solid var(--line);border-radius:6px;padding:12px 14px 10px}
+.tile b{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:1.6rem;line-height:1.1;font-weight:700}
+.tile span{font-size:.85rem;color:var(--mute)}
+.tile[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.tile[aria-pressed="true"] span{color:inherit;opacity:.85}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.tools input,.tools select{font:inherit;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:6px;padding:10px 12px;min-height:44px}
+.tools input{flex:1 1 220px}
+.count{color:var(--mute);font-size:.92rem;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;padding-bottom:40px}
+.card{font:inherit;text-align:left;cursor:pointer;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:150px}
+.card:hover{border-color:var(--accent)}
+.card h3{margin:0;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:1.75rem;line-height:1.05;font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.82rem;border:1px solid var(--line);border-radius:4px;padding:1px 8px;color:var(--mute)}
+.lvl{margin-top:auto;display:flex;align-items:center;gap:8px;font-size:.86rem;color:var(--mute)}
+.bars{display:flex;gap:3px}.bars s{display:block;width:16px;height:6px;border-radius:2px;background:var(--line);text-decoration:none}
+.bars s.on{background:var(--chalk)}
+.empty{grid-column:1/-1;padding:28px;border:1.5px dashed var(--line);border-radius:8px;color:var(--mute)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+dialog{width:calc(100% - 24px);max-width:580px;max-height:calc(100% - 24px);padding:0;border:0;border-radius:12px;background:var(--surface);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.dh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 18px 8px}
+.dh h2{margin:0;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:2.4rem;line-height:1;font-weight:700}
+.x{font:inherit;cursor:pointer;background:none;color:var(--ink);border:1.5px solid var(--line);border-radius:6px;min-width:44px;min-height:44px}
+.db{padding:4px 18px 22px}
+.video{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;margin:8px 0 16px;border-radius:8px;border:1.5px dashed var(--line);color:var(--mute);font-size:.92rem}
+.db h4{margin:18px 0 6px;font-size:1.02rem}
+.db ol,.db ul{margin:0;padding-left:1.25rem}
+.db li{margin:0 0 6px}
+.rx{background:var(--bg);border-radius:8px;padding:10px 14px;margin-top:18px}
+footer{border-top:1px solid var(--line);padding:18px 0 28px;color:var(--mute);font-size:.88rem}
+@media (prefers-reduced-motion:no-preference){.tile,.card{transition:border-color .15s,background-color .15s}}
+[hidden]{display:none!important}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px}
+.nav{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:6px}
+.nav button{font:inherit;font-weight:500;cursor:pointer;background:none;color:var(--ink);border:1.5px solid var(--line);border-radius:6px;padding:8px 14px;min-height:44px}
+.nav button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+h2.pg{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:clamp(2.6rem,10vw,4.6rem);line-height:.95;margin:22px 0 10px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;max-width:640px;margin:18px 0}
+.form label{display:flex;flex-direction:column;gap:4px;font-size:.92rem;color:var(--mute)}
+.form input,.form select{font:inherit;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:6px;padding:10px 12px;min-height:44px}
+.btn{font:inherit;font-weight:600;cursor:pointer;background:var(--accent);color:var(--on-accent);border:1.5px solid var(--accent);border-radius:6px;padding:10px 20px;min-height:44px}
+.btn.alt{background:none;color:var(--ink);border-color:var(--line)}
+.btn:disabled{opacity:.6;cursor:default}
+.note{color:var(--mute);font-size:.92rem;max-width:62ch}
+.msg{padding:10px 14px;border:1.5px solid var(--chalk);border-radius:8px;margin:12px 0;max-width:62ch}
+.res{max-width:760px;padding-bottom:36px}.res h4{margin:16px 0 6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--surface);border:1.5px solid var(--line);border-radius:8px;padding:12px}
+.stat b{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:2.1rem;line-height:1}
+.stat span{font-size:.85rem;color:var(--mute)}
+.meal{background:var(--surface);border:1.5px solid var(--line);border-radius:8px;padding:12px 14px;margin:0 0 10px}
+.meal h4{margin:0 0 2px;font-size:1.05rem}
+.mm{display:block;width:100%;max-width:380px;margin:8px auto 2px}
+.b{fill:var(--bg);stroke:var(--line);stroke-width:1}
+.m{fill:var(--line);stroke:var(--mute);stroke-width:.5}.m.p{fill:var(--accent)}.m.s{fill:var(--chalk)}
+.t{fill:var(--mute);font-size:11px;font-family:inherit}
+.leg{display:flex;gap:16px;justify-content:center;font-size:.85rem;color:var(--mute);margin:0 0 6px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:18px 0}
+.day{background:var(--surface);border:1.5px solid var(--line);border-radius:8px;padding:14px}
+.day h4{margin:0 0 8px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:1.4rem;line-height:1.1}
+.day.rest{background:none;border-style:dashed}
+.day ol{margin:0;padding-left:1.2rem}.day li{margin:0 0 6px}
+.lk{font:inherit;font-weight:600;cursor:pointer;background:none;border:0;padding:0;color:var(--accent);text-align:left;text-decoration:underline;text-underline-offset:3px}
+.sup{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:18px 0}
+.sc{background:var(--surface);border:1.5px solid var(--line);border-radius:8px;padding:16px}
+.sc h3{margin:0 0 8px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:1.7rem;line-height:1.05}
+.sc dl{margin:10px 0 0}.sc dt{font-weight:600;font-size:.86rem;color:var(--mute)}.sc dd{margin:0 0 8px}
+.ev{display:inline-block;font-size:.8rem;font-weight:600;padding:2px 8px;border-radius:4px;background:var(--accent);color:var(--on-accent)}
+.ev.o{background:var(--chalk);color:#1B1400}
+.card:hover{border-color:var(--accent);box-shadow:0 2px 0 var(--accent)}
+.top{gap:0 18px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.brand{padding:14px 0}
+.nav{flex:1;gap:2px;padding:0;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+.nav button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:16px 12px;white-space:nowrap;color:var(--mute)}
+.nav button[aria-pressed="true"]{background:none;color:var(--ink);border-bottom-color:var(--accent)}
+@media (max-width:860px){.nav{order:3;flex-basis:100%}}
+.prof{position:relative;display:flex;gap:8px;align-items:center}
+.prof .btn{padding:8px 16px}
+.av{width:42px;height:42px;border-radius:50%;border:0;background:var(--accent);color:var(--on-accent);font:inherit;font-weight:700;cursor:pointer}
+.pm{position:absolute;right:0;top:50px;min-width:220px;background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:6px;z-index:20;box-shadow:0 10px 28px rgba(0,0,0,.2)}
+.pm .who{padding:8px 10px 10px;border-bottom:1px solid var(--line);margin-bottom:4px}.pm .who b{display:block}
+.pm button{display:block;width:100%;text-align:left;font:inherit;background:none;border:0;color:var(--ink);padding:10px;border-radius:6px;cursor:pointer;min-height:44px}.pm button:hover{background:var(--bg)}
+.hero{background:var(--ink);color:var(--bg);border-radius:14px;padding:clamp(22px,5vw,52px);margin:10px 0 22px}
+.hero .eb{font-weight:600;letter-spacing:.14em;font-size:.8rem;color:var(--chalk)}
+.hero h1{max-width:12ch;margin:10px 0 12px;font-size:clamp(3rem,11vw,5.6rem)}
+.hero p{max-width:46ch;opacity:.82;font-size:1.1rem;margin:0 0 22px}
+.hero .row{display:flex;flex-wrap:wrap;gap:10px}
+.btn.gh{background:none;color:inherit;border-color:currentColor}
+.hstats{display:flex;flex-wrap:wrap;gap:26px;margin-top:30px;padding-top:20px;border-top:1px solid rgba(128,140,155,.4)}
+.hstats b{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:2.4rem;line-height:1}.hstats span{font-size:.85rem;opacity:.75}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-bottom:40px}
+.feat .card p{margin:0;color:var(--mute);font-size:.92rem}
+.auth{max-width:440px;margin:0 auto;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:24px}
+.seg{display:flex;gap:4px;background:var(--bg);padding:4px;border-radius:8px;margin-bottom:14px}
+.seg button{flex:1;font:inherit;font-weight:600;border:0;background:none;color:var(--mute);border-radius:6px;padding:10px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.pr{background:var(--surface);border:1.5px solid var(--line);border-radius:8px;padding:12px 14px;margin:0 0 10px}
+.pr summary{cursor:pointer;min-height:32px}.pb{margin-top:12px}
+.mh{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:22px;align-items:start}
+@media (max-width:860px){.mh{grid-template-columns:1fr}}
+.bm{background:#141414;border-radius:14px 14px 0 0;padding:14px 10px 4px}
+.bm svg{display:block;width:100%;max-width:560px;margin:0 auto}
+.z{fill:#2f333a;stroke:#f2f2f2;stroke-width:1.4;stroke-linejoin:round;cursor:pointer;transition:fill .15s}
+.z:hover{fill:#5b6370}.z.on{fill:#E53935}.z.on:hover{fill:#FF5A55}
+.nz{fill:#23262c;stroke:#f2f2f2;stroke-width:1.4}
+.zt{fill:#9aa3ae;font-size:13px;text-anchor:middle;font-family:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;background:#141414;border-radius:0 0 14px 14px;padding:10px 10px 16px}
+.chip{font:inherit;font-weight:600;cursor:pointer;background:transparent;color:#eee;border:1.5px solid #4a505a;border-radius:999px;padding:8px 16px;min-height:40px}
+.chip[aria-pressed="true"]{background:#E53935;border-color:#E53935;color:#fff}
+.wz{max-width:760px}
+.pgs{display:flex;gap:6px;margin:4px 0 6px}.pgs i{flex:1;height:5px;border-radius:3px;background:var(--line)}.pgs i.on{background:var(--accent)}
+.wl{font-size:.85rem;color:var(--mute);margin:0 0 6px}
+.stp[hidden]{display:none}
+.stp h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:2.1rem;line-height:1;margin:0 0 10px}
+.wn{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+#psave{margin:0 0 14px}
+.wrap{max-width:none;padding:0 clamp(14px,2.4vw,32px)}
+.wz,.res,.stats,.form{max-width:none}
+.bm svg{max-width:680px}
+.top{background:#0B1118;margin:0 calc(-1*clamp(14px,2.4vw,32px));padding:0 clamp(14px,2.4vw,32px);border-bottom:3px solid var(--accent)}
+.brand{color:#fff;font-size:1.7rem;letter-spacing:.05em;text-transform:uppercase}
+.brand i{background:#fff}.brand span{color:var(--accent)}
+.nav button{color:#9fb0c2;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem}
+.nav button[aria-pressed="true"]{color:#fff}
+.prof .btn.alt{color:#fff;border-color:#3a4757}
+h1,h2.pg,.stp h3,.sc h3,.day h4{text-transform:uppercase}
+.btn{border-radius:3px;text-transform:uppercase;letter-spacing:.06em;font-size:.86rem}
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#0B1118 0%,#121c29 55%,#241008 100%);color:#fff;border-radius:6px;min-height:min(70vh,520px)}
+.hero>*{position:relative;z-index:1}
+.hero::before{content:"";position:absolute;inset:0;z-index:0;background:repeating-linear-gradient(120deg,transparent 0 46px,rgba(255,255,255,.03) 46px 48px)}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:440px;height:440px;border-radius:50%;border:36px solid rgba(217,72,15,.22);box-shadow:inset 0 0 0 16px rgba(255,255,255,.04)}
+.hero .hero-art{position:absolute;z-index:0;right:-30px;bottom:-24px;width:min(68%,640px);opacity:.3}
+.hero h1{max-width:14ch}
+@media (max-width:640px){.hero .hero-art{width:110%;opacity:.18}}
+
+/* --- BÖLÜMLERE ÖZEL PROFESYONEL ARKA PLAN GÖRSELLERİ --- */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.12; 
+  filter: grayscale(70%) contrast(120%); 
+  pointer-events: none;
+  transition: background-image 0.4s ease-in-out; 
+}
+
+.wrap {
+  position: relative;
+  z-index: 1;
+}
+
+body:has(#v-home:not([hidden]))::before {
+  background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1920&auto=format&fit=crop');
+}
+
+body:has(#v-moves:not([hidden]))::before {
+  background-image: url('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1920&auto=format&fit=crop');
+}
+
+body:has(#v-diet:not([hidden]))::before {
+  background-image: url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1920&auto=format&fit=crop');
+}
+
+body:has(#v-plan:not([hidden]))::before {
+  background-image: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1920&auto=format&fit=crop');
+}
+
+body:has(#v-supp:not([hidden]))::before {
+  background-image: url('https://images.unsplash.com/photo-1593095948071-474c5cc2989d?q=80&w=1920&auto=format&fit=crop');
+}
+
+body:has(#v-auth:not([hidden]))::before,
+body:has(#v-prof:not([hidden]))::before {
+  background-image: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1920&auto=format&fit=crop');
+}
+
+/* --- GELİŞMİŞ LOGO VE ŞABLON TASARIMI (MODERN UI) --- */
+.top {
+    position: sticky !important;
+    top: 0;
+    z-index: 100;
+    background: rgba(11, 17, 24, 0.75) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: none !important;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+    transition: all 0.3s ease;
+}
+
+.top::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+}
+
+.brand {
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.6);
+    gap: 16px !important;
+}
+
+.brand span {
+    background: linear-gradient(135deg, var(--accent), #ff9a44);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-style: italic;
+    padding-right: 5px;
+}
+
+.arm-logo {
+    margin-right: 8px;
+    filter: drop-shadow(0 4px 8px rgba(217, 72, 15, 0.4));
+    transition: transform 0.3s ease;
+}
+.brand:hover .arm-logo {
+    transform: scale(1.1) rotate(-5deg);
+}
+
+.nav button {
+    border-bottom: none !important;
+    position: relative;
+    transition: transform 0.2s ease, color 0.3s ease !important;
+    overflow: hidden;
+}
+
+.nav button::after {
+    content: '';
+    position: absolute;
+    bottom: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 3px;
+    background: var(--accent);
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 3px;
+}
+
+.nav button:hover {
+    transform: translateY(-2px);
+    color: #fff !important;
+}
+
+.nav button:hover::after {
+    width: 50%;
+}
+
+.nav button[aria-pressed="true"]::after {
+    width: calc(100% - 24px);
+    box-shadow: 0 -2px 10px var(--accent);
+}
+
+.btn {
+    background: linear-gradient(135deg, var(--accent), #ff7a45) !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(217, 72, 15, 0.3);
+    transition: all 0.3s ease !important;
+}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(217, 72, 15, 0.5);
+}
+
+.btn.alt {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.2) !important;
+    color: var(--ink) !important;
+    box-shadow: none;
+}
+
+.top .btn.alt { color: #fff !important; }
+
+.card, .tile, .day, .sc, .stat, .meal {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease, border-color 0.3s ease !important;
+    will-change: transform;
+}
+
+.card:hover, .tile:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+    border-color: var(--accent) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+    .card:hover, .tile:hover {
+        box-shadow: 0 12px 24px rgba(217, 72, 15, 0.15);
+    }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+  <div class="brand">
+    <svg class="arm-logo" viewBox="0 0 56 52" width="46" height="42" role="img" aria-label="MS GYM logosu">
+      <defs><lineargradient id="logo-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--accent)"></stop><stop offset="1" style="stop-color:#ff9a44"></stop></lineargradient></defs>
+      <path fill="url(#logo-grad)" d="M31 22L30 33C26 26 15 24 9 31L8 42C11 47 33 48 41 45C44 44 44 39 43 35L42 22Z"></path>
+      <path d="M14 33c3-4 9-4 13 0" fill="none" stroke="#0b1118" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"></path>
+      <rect x="29" y="12" width="14" height="12" rx="4.5" fill="url(#logo-grad)" stroke="#0b1118" stroke-opacity=".35"></rect>
+      <path d="M21 17.5H51" stroke="#e8edf2" stroke-width="3.2" stroke-linecap="round"></path>
+      <rect x="15" y="6" width="6" height="23" rx="2" fill="#e8edf2"></rect><rect x="51" y="6" width="5" height="23" rx="2" fill="#e8edf2"></rect>
+      <path d="M33 14v8M37 14v8M41 15v6" stroke="#0b1118" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"></path>
+    </svg>
+    MS <span>GYM</span>
+  </div>
+  <nav class="nav" aria-label="Ana menü">
+    <button data-v="home" aria-pressed="true">Ana sayfa</button>
+    <button data-v="moves" aria-pressed="false">Hareketler</button>
+    <button data-v="plan" aria-pressed="false">Haftalık program</button>
+    <button data-v="diet" aria-pressed="false">Diyet programı</button>
+    <button data-v="supp" aria-pressed="false">Takviyeler</button>
+  </nav>
+  <div class="prof" id="prof"><button class="btn alt" data-v="auth" data-m="in">Giriş yap</button><button class="btn" data-v="auth" data-m="up">Üye ol</button></div>
+</div>
+<section id="v-home"><div class="hero"><svg class="hero-art" viewBox="0 0 600 300" aria-hidden="true" focusable="false"><rect x="30" y="144" width="540" height="12" rx="6" fill="#fff"></rect><g style="fill:var(--accent)"><rect x="70" y="50" width="30" height="200" rx="8"></rect><rect x="500" y="50" width="30" height="200" rx="8"></rect></g><g fill="#fff"><rect x="104" y="75" width="24" height="150" rx="7"></rect><rect x="472" y="75" width="24" height="150" rx="7"></rect><rect x="132" y="100" width="18" height="100" rx="6"></rect><rect x="450" y="100" width="18" height="100" rx="6"></rect><rect x="154" y="136" width="12" height="28" rx="3"></rect><rect x="434" y="136" width="12" height="28" rx="3"></rect></g></svg><div class="eb">MS GYM &nbsp;|&nbsp; GÜÇ. DİSİPLİN. FORM.</div><h1>Her tekrar seni ileri taşır.</h1><p>Hareketleri doğru formla öğren, sana uygun haftalık programı ve diyeti oluştur, hepsini profilinde sakla.</p><div class="row"><button class="btn" data-v="plan">Haftalık program oluştur</button><button class="btn gh" data-v="moves">Hareketleri keşfet</button></div><div class="hstats"><div><b id="hs1">61</b><span>hareket</span></div><div><b id="hs2">6</b><span>kas grubu</span></div><div><b id="hs3">5</b><span>ekipman türü</span></div><div><b>3–5</b><span>günlük program</span></div></div></div>
+<section aria-label="Kas grubu seçimi" style="margin:0 0 38px"><h2 class="pg" style="margin-top:0">Kas grubunu seç</h2><p class="lead" style="margin-bottom:16px">Vücut şemasında bir kasa dokun, o kas grubunun hareketlerini ve nasıl yapıldıklarını gör.</p><div class="mh"><div class="mp" id="mp-home" data-mp="home"><div class="bm" id="bm-home"><svg viewBox="0 0 440 524" role="img" aria-label="Vücut şeması, kas grubu seçimi"><ellipse class="nz" cx="110" cy="32" rx="17" ry="22"></ellipse><rect class="nz" x="102" y="52" width="16" height="16"></rect><ellipse class="nz" cx="30" cy="236" rx="7" ry="12"></ellipse><ellipse class="nz" cx="190" cy="236" rx="7" ry="12"></ellipse><ellipse class="nz" cx="86" cy="492" rx="12" ry="8"></ellipse><ellipse class="nz" cx="134" cy="492" rx="12" ry="8"></ellipse><ellipse class="nz" cx="88" cy="348" rx="10" ry="9"></ellipse><ellipse class="nz" cx="132" cy="348" rx="10" ry="9"></ellipse><polygon class="nz" points="84,198 136,198 124,232 96,232"></polygon><ellipse class="z" data-g="Omuz" cx="60" cy="98" rx="16" ry="16" transform="rotate(0 60 98)"></ellipse><ellipse class="z" data-g="Omuz" cx="160" cy="98" rx="16" ry="16" transform="rotate(0 160 98)"></ellipse><ellipse class="z" data-g="Kol" cx="48" cy="140" rx="10" ry="26" transform="rotate(8 48 140)"></ellipse><ellipse class="z" data-g="Kol" cx="172" cy="140" rx="10" ry="26" transform="rotate(-8 172 140)"></ellipse><ellipse class="z" data-g="Kol" cx="38" cy="192" rx="9" ry="28" transform="rotate(10 38 192)"></ellipse><ellipse class="z" data-g="Kol" cx="182" cy="192" rx="9" ry="28" transform="rotate(-10 182 192)"></ellipse><polygon class="z" data-g="Sırt" points="101,64 72,82 88,86 101,74"></polygon><polygon class="z" data-g="Sırt" points="119,64 148,82 132,86 119,74"></polygon><polygon class="z" data-g="Göğüs" points="108,86 76,86 70,108 82,124 108,120"></polygon><polygon class="z" data-g="Göğüs" points="112,86 144,86 150,108 138,124 112,120"></polygon><polygon class="z" data-g="Karın" points="92,128 78,134 80,184 90,196 93,160"></polygon><polygon class="z" data-g="Karın" points="128,128 142,134 140,184 130,196 127,160"></polygon><rect class="z" data-g="Karın" x="95" y="128" width="13" height="19" rx="4"></rect><rect class="z" data-g="Karın" x="112" y="128" width="13" height="19" rx="4"></rect><rect class="z" data-g="Karın" x="95" y="149" width="13" height="19" rx="4"></rect><rect class="z" data-g="Karın" x="112" y="149" width="13" height="19" rx="4"></rect><rect class="z" data-g="Karın" x="95" y="170" width="13" height="19" rx="4"></rect><rect class="z" data-g="Karın" x="112" y="170" width="13" height="19" rx="4"></rect><ellipse class="z" data-g="Bacak" cx="88" cy="284" rx="19" ry="58" transform="rotate(3 88 284)"></ellipse><ellipse class="z" data-g="Bacak" cx="132" cy="284" rx="19" ry="58" transform="rotate(-3 132 284)"></ellipse><ellipse class="z" data-g="Bacak" cx="87" cy="410" rx="13" ry="42" transform="rotate(0 87 410)"></ellipse><ellipse class="z" data-g="Bacak" cx="133" cy="410" rx="13" ry="42" transform="rotate(0 133 410)"></ellipse><text class="zt" x="110" y="516">Ön</text><ellipse class="nz" cx="330" cy="32" rx="17" ry="22"></ellipse><rect class="nz" x="322" y="52" width="16" height="16"></rect><ellipse class="nz" cx="250" cy="236" rx="7" ry="12"></ellipse><ellipse class="nz" cx="410" cy="236" rx="7" ry="12"></ellipse><ellipse class="nz" cx="306" cy="492" rx="12" ry="8"></ellipse><ellipse class="nz" cx="354" cy="492" rx="12" ry="8"></ellipse><ellipse class="nz" cx="308" cy="352" rx="10" ry="9"></ellipse><ellipse class="nz" cx="352" cy="352" rx="10" ry="9"></ellipse><polygon class="nz" points="304,198 356,198 344,232 316,232"></polygon><ellipse class="z" data-g="Omuz" cx="280" cy="98" rx="16" ry="16" transform="rotate(0 280 98)"></ellipse><ellipse class="z" data-g="Omuz" cx="380" cy="98" rx="16" ry="16" transform="rotate(0 380 98)"></ellipse><ellipse class="z" data-g="Kol" cx="268" cy="140" rx="10" ry="26" transform="rotate(8 268 140)"></ellipse><ellipse class="z" data-g="Kol" cx="392" cy="140" rx="10" ry="26" transform="rotate(-8 392 140)"></ellipse><ellipse class="z" data-g="Kol" cx="258" cy="192" rx="9" ry="28" transform="rotate(10 258 192)"></ellipse><ellipse class="z" data-g="Kol" cx="402" cy="192" rx="9" ry="28" transform="rotate(-10 402 192)"></ellipse><polygon class="z" data-g="Sırt" points="330,64 292,86 330,134 368,86"></polygon><polygon class="z" data-g="Sırt" points="290,98 318,138 322,176 304,172 292,138"></polygon><polygon class="z" data-g="Sırt" points="370,98 342,138 338,176 356,172 368,138"></polygon><rect class="z" data-g="Sırt" x="318" y="176" width="24" height="28" rx="6"></rect><ellipse class="z" data-g="Bacak" cx="312" cy="226" rx="19" ry="20" transform="rotate(0 312 226)"></ellipse><ellipse class="z" data-g="Bacak" cx="348" cy="226" rx="19" ry="20" transform="rotate(0 348 226)"></ellipse><ellipse class="z" data-g="Bacak" cx="308" cy="300" rx="18" ry="50" transform="rotate(3 308 300)"></ellipse><ellipse class="z" data-g="Bacak" cx="352" cy="300" rx="18" ry="50" transform="rotate(-3 352 300)"></ellipse><ellipse class="z" data-g="Bacak" cx="308" cy="402" rx="14" ry="36" transform="rotate(0 308 402)"></ellipse><ellipse class="z" data-g="Bacak" cx="352" cy="402" rx="14" ry="36" transform="rotate(0 352 402)"></ellipse><text class="zt" x="330" y="516">Arka</text></svg></div><div class="chips" id="ch-home"><span style="color:#9aa3ae;font-size:.92rem;padding:8px 0">Bir kasa dokun</span></div></div><div id="mex"><div class="msg">Bir kas grubuna dokun; hareketlerini ve nasıl yapıldıklarını burada gör.</div></div></div></section>
+</section>
+<section id="v-moves" hidden=""><h1>Hareketi doğru öğren.</h1>
+<p class="lead">Temel gym hareketleri: nasıl yapılır, en sık hangi hatalar görülür, kaç set ve tekrar yapılır.</p>
+
+<div class="tiles" id="tiles" role="group" aria-label="Kas grubu"><button class="tile" data-k="Hepsi" aria-pressed="true"><b>Hepsi</b><span>61 hareket</span></button><button class="tile" data-k="Göğüs" aria-pressed="false"><b>Göğüs</b><span>10 hareket</span></button><button class="tile" data-k="Sırt" aria-pressed="false"><b>Sırt</b><span>9 hareket</span></button><button class="tile" data-k="Bacak" aria-pressed="false"><b>Bacak</b><span>14 hareket</span></button><button class="tile" data-k="Omuz" aria-pressed="false"><b>Omuz</b><span>9 hareket</span></button><button class="tile" data-k="Kol" aria-pressed="false"><b>Kol</b><span>12 hareket</span></button><button class="tile" data-k="Karın" aria-pressed="false"><b>Karın</b><span>7 hareket</span></button></div>
+
+<div class="tools">
+<input id="q" type="search" placeholder="Hareket ara" aria-label="Hareket ara">
+<select id="eq" aria-label="Ekipman"><option value="">Tüm ekipmanlar</option><option>Makine</option><option>Kablo</option><option>Barbell</option><option>Dumbbell</option><option>Vücut ağırlığı</option></select><select id="lv" aria-label="Seviye"><option value="0">Tüm seviyeler</option><option value="1">Başlangıç</option><option value="2">Orta</option><option value="3">İleri</option></select>
+</div>
+<p class="count" id="count" aria-live="polite">61 hareket</p>
+<div class="grid" id="grid"><button class="card" data-i="0"><h3>Squat</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="1"><h3>Rumen deadlift</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="2"><h3>Lunge</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="3"><h3>Bench press</h3><div class="tags"><span class="tag">Göğüs</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="4"><h3>Şınav</h3><div class="tags"><span class="tag">Göğüs</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="5"><h3>Barfiks</h3><div class="tags"><span class="tag">Sırt</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="6"><h3>Dumbbell row</h3><div class="tags"><span class="tag">Sırt</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="7"><h3>Omuz press</h3><div class="tags"><span class="tag">Omuz</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="8"><h3>Yan raise</h3><div class="tags"><span class="tag">Omuz</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="9"><h3>Biceps curl</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="10"><h3>Triceps pushdown</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Kablo</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="11"><h3>Plank</h3><div class="tags"><span class="tag">Karın</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="12"><h3>Leg press</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="13"><h3>Leg extension</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="14"><h3>Leg curl</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="15"><h3>Hip thrust</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="16"><h3>Baldır makinesi</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="17"><h3>Chest press makinesi</h3><div class="tags"><span class="tag">Göğüs</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="18"><h3>Incline dumbbell press</h3><div class="tags"><span class="tag">Göğüs</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="19"><h3>Dips</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="20"><h3>Lat pulldown</h3><div class="tags"><span class="tag">Sırt</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="21"><h3>Seated cable row</h3><div class="tags"><span class="tag">Sırt</span><span class="tag">Kablo</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="22"><h3>Omuz press makinesi</h3><div class="tags"><span class="tag">Omuz</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="23"><h3>Face pull</h3><div class="tags"><span class="tag">Omuz</span><span class="tag">Kablo</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="24"><h3>Hammer curl</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="25"><h3>Cable crunch</h3><div class="tags"><span class="tag">Karın</span><span class="tag">Kablo</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="26"><h3>Incline bench press</h3><div class="tags"><span class="tag">Göğüs</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="27"><h3>Dumbbell fly</h3><div class="tags"><span class="tag">Göğüs</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="28"><h3>Pec deck</h3><div class="tags"><span class="tag">Göğüs</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="29"><h3>Cable crossover</h3><div class="tags"><span class="tag">Göğüs</span><span class="tag">Kablo</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="30"><h3>Deadlift</h3><div class="tags"><span class="tag">Sırt</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="31"><h3>Barbell row</h3><div class="tags"><span class="tag">Sırt</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="32"><h3>Hyperextension</h3><div class="tags"><span class="tag">Sırt</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="33"><h3>Goblet squat</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="34"><h3>Bulgarian split squat</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="35"><h3>Hack squat</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="36"><h3>Barbell omuz press</h3><div class="tags"><span class="tag">Omuz</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="37"><h3>Arnold press</h3><div class="tags"><span class="tag">Omuz</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="38"><h3>Arka omuz makinesi</h3><div class="tags"><span class="tag">Omuz</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="39"><h3>Barbell curl</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="40"><h3>Preacher curl</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Makine</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="41"><h3>Skull crusher</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="42"><h3>Overhead triceps extension</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="43"><h3>Hanging leg raise</h3><div class="tags"><span class="tag">Karın</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class=""></s></span>Orta</div></button><button class="card" data-i="44"><h3>Russian twist</h3><div class="tags"><span class="tag">Karın</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="45"><h3>Dead bug</h3><div class="tags"><span class="tag">Karın</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="46"><h3>Front squat</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="47"><h3>Pistol squat</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="48"><h3>Nordic hamstring curl</h3><div class="tags"><span class="tag">Bacak</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="49"><h3>Paused bench press</h3><div class="tags"><span class="tag">Göğüs</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="50"><h3>Archer push-up</h3><div class="tags"><span class="tag">Göğüs</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="51"><h3>Ağırlıklı barfiks</h3><div class="tags"><span class="tag">Sırt</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="52"><h3>Pendlay row</h3><div class="tags"><span class="tag">Sırt</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="53"><h3>Push press</h3><div class="tags"><span class="tag">Omuz</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="54"><h3>Handstand push-up</h3><div class="tags"><span class="tag">Omuz</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="55"><h3>Close-grip bench press</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Barbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="56"><h3>Zottman curl</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="57"><h3>Ab wheel rollout</h3><div class="tags"><span class="tag">Karın</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="58"><h3>Dragon flag</h3><div class="tags"><span class="tag">Karın</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="on"></s><s class="on"></s></span>İleri</div></button><button class="card" data-i="59"><h3>Bilek curl</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Dumbbell</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button><button class="card" data-i="60"><h3>Pirinç kovası</h3><div class="tags"><span class="tag">Kol</span><span class="tag">Vücut ağırlığı</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class=""></s><s class=""></s></span>Başlangıç</div></button></div></section>
+<section id="v-diet" hidden=""><h2 class="pg">Diyet programı</h2><p class="lead">Boyuna, kilona ve hedefine göre günlük kalori, makro ve örnek menü.</p><div id="dgate"></div>
+<div class="wz"><div class="pgs" id="pg-diet"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><p class="wl" id="wl-diet">Adım 1 / 3</p><p class="note" id="wm-diet" role="alert" style="min-height:1.3em;margin:0 0 8px"></p><div class="stp" id="st-diet-1"><h3>Kişisel bilgiler</h3><div class="form" style="margin:0 0 4px"><label>Yaş<input id="da" type="number" inputmode="numeric" value="25"></label><label>Cinsiyet<select id="ds"><option value="e">Erkek</option><option value="k">Kadın</option></select></label><label>Boy (cm)<input id="dh" type="number" inputmode="numeric" placeholder="175"></label><label>Kilo (kg)<input id="dw" type="number" inputmode="decimal" placeholder="75"></label></div><div class="wn"><button class="btn" data-w="next" data-ws="diet">İleri</button></div></div><div class="stp" id="st-diet-2" hidden=""><h3>Aktivite düzeyin</h3><div class="form" style="margin:0 0 4px"><label>Aktivite<select id="dc"><option value="1.2">Az hareketli</option><option value="1.375">Haftada 1–3 antrenman</option><option value="1.55" selected="">Haftada 3–5 antrenman</option><option value="1.725">Haftada 6–7 antrenman</option></select></label></div><div class="wn"><button class="btn alt" data-w="back" data-ws="diet">Geri</button><button class="btn" data-w="next" data-ws="diet">İleri</button></div></div><div class="stp" id="st-diet-3" hidden=""><h3>Hedefin</h3><div class="form" style="margin:0 0 4px"><label>Hedef<select id="dg"><option value="ver">Kilo vermek</option><option value="koru">Kilomu korumak</option><option value="kas">Kas kazanmak</option></select></label></div><div class="wn"><button class="btn alt" data-w="back" data-ws="diet">Geri</button><button class="btn" id="dgo">Programı oluştur</button></div></div><div class="stp" id="st-diet-4" hidden=""><div id="rs-diet"><div class="res" id="dres"></div></div><div class="wn"><button class="btn alt" data-w="back" data-ws="diet">Geri</button><button class="btn alt" data-w="reset" data-ws="diet">Baştan başla</button></div></div></div>
+</section>
+<section id="v-plan" hidden=""><h2 class="pg">Haftalık program</h2><p class="lead">Gün sayını, seviyeni ve nerede çalışacağını seç; sana haftalık bir program hazırlayalım.</p><div class="wz"><div class="pgs" id="pg-plan"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><p class="wl" id="wl-plan">Adım 1 / 3</p><p class="note" id="wm-plan" role="alert" style="min-height:1.3em;margin:0 0 8px"></p><div class="stp" id="st-plan-1"><h3>Kas gruplarını seç</h3><p class="note" style="margin:0 0 10px">Çalışmak istediğin kas gruplarına dokun, birden fazla seçebilirsin.</p><div class="mp" id="mp-plan" data-mp="plan"><div class="bm" id="bm-plan"><svg viewBox="0 0 440 524" role="img" aria-label="Vücut şeması, kas grubu seçimi"><ellipse class="nz" cx="110" cy="32" rx="17" ry="22"></ellipse><rect class="nz" x="102" y="52" width="16" height="16"></rect><ellipse class="nz" cx="30" cy="236" rx="7" ry="12"></ellipse><ellipse class="nz" cx="190" cy="236" rx="7" ry="12"></ellipse><ellipse class="nz" cx="86" cy="492" rx="12" ry="8"></ellipse><ellipse class="nz" cx="134" cy="492" rx="12" ry="8"></ellipse><ellipse class="nz" cx="88" cy="348" rx="10" ry="9"></ellipse><ellipse class="nz" cx="132" cy="348" rx="10" ry="9"></ellipse><polygon class="nz" points="84,198 136,198 124,232 96,232"></polygon><ellipse class="z" data-g="Omuz" cx="60" cy="98" rx="16" ry="16" transform="rotate(0 60 98)"></ellipse><ellipse class="z" data-g="Omuz" cx="160" cy="98" rx="16" ry="16" transform="rotate(0 160 98)"></ellipse><ellipse class="z" data-g="Kol" cx="48" cy="140" rx="10" ry="26" transform="rotate(8 48 140)"></ellipse><ellipse class="z" data-g="Kol" cx="172" cy="140" rx="10" ry="26" transform="rotate(-8 172 140)"></ellipse><ellipse class="z" data-g="Kol" cx="38" cy="192" rx="9" ry="28" transform="rotate(10 38 192)"></ellipse><ellipse class="z" data-g="Kol" cx="182" cy="192" rx="9" ry="28" transform="rotate(-10 182 192)"></ellipse><polygon class="z" data-g="Sırt" points="101,64 72,82 88,86 101,74"></polygon><polygon class="z" data-g="Sırt" points="119,64 148,82 132,86 119,74"></polygon><polygon class="z" data-g="Göğüs" points="108,86 76,86 70,108 82,124 108,120"></polygon><polygon class="z" data-g="Göğüs" points="112,86 144,86 150,108 138,124 112,120"></polygon><polygon class="z" data-g="Karın" points="92,128 78,134 80,184 90,196 93,160"></polygon><polygon class="z" data-g="Karın" points="128,128 142,134 140,184 130,196 127,160"></polygon><rect class="z" data-g="Karın" x="95" y="128" width="13" height="19" rx="4"></rect><rect class="z" data-g="Karın" x="112" y="128" width="13" height="19" rx="4"></rect><rect class="z" data-g="Karın" x="95" y="149" width="13" height="19" rx="4"></rect><rect class="z" data-g="Karın" x="112" y="149" width="13" height="19" rx="4"></rect><rect class="z" data-g="Karın" x="95" y="170" width="13" height="19" rx="4"></rect><rect class="z" data-g="Karın" x="112" y="170" width="13" height="19" rx="4"></rect><ellipse class="z" data-g="Bacak" cx="88" cy="284" rx="19" ry="58" transform="rotate(3 88 284)"></ellipse><ellipse class="z" data-g="Bacak" cx="132" cy="284" rx="19" ry="58" transform="rotate(-3 132 284)"></ellipse><ellipse class="z" data-g="Bacak" cx="87" cy="410" rx="13" ry="42" transform="rotate(0 87 410)"></ellipse><ellipse class="z" data-g="Bacak" cx="133" cy="410" rx="13" ry="42" transform="rotate(0 133 410)"></ellipse><text class="zt" x="110" y="516">Ön</text><ellipse class="nz" cx="330" cy="32" rx="17" ry="22"></ellipse><rect class="nz" x="322" y="52" width="16" height="16"></rect><ellipse class="nz" cx="250" cy="236" rx="7" ry="12"></ellipse><ellipse class="nz" cx="410" cy="236" rx="7" ry="12"></ellipse><ellipse class="nz" cx="306" cy="492" rx="12" ry="8"></ellipse><ellipse class="nz" cx="354" cy="492" rx="12" ry="8"></ellipse><ellipse class="nz" cx="308" cy="352" rx="10" ry="9"></ellipse><ellipse class="nz" cx="352" cy="352" rx="10" ry="9"></ellipse><polygon class="nz" points="304,198 356,198 344,232 316,232"></polygon><ellipse class="z" data-g="Omuz" cx="280" cy="98" rx="16" ry="16" transform="rotate(0 280 98)"></ellipse><ellipse class="z" data-g="Omuz" cx="380" cy="98" rx="16" ry="16" transform="rotate(0 380 98)"></ellipse><ellipse class="z" data-g="Kol" cx="268" cy="140" rx="10" ry="26" transform="rotate(8 268 140)"></ellipse><ellipse class="z" data-g="Kol" cx="392" cy="140" rx="10" ry="26" transform="rotate(-8 392 140)"></ellipse><ellipse class="z" data-g="Kol" cx="258" cy="192" rx="9" ry="28" transform="rotate(10 258 192)"></ellipse><ellipse class="z" data-g="Kol" cx="402" cy="192" rx="9" ry="28" transform="rotate(-10 402 192)"></ellipse><polygon class="z" data-g="Sırt" points="330,64 292,86 330,134 368,86"></polygon><polygon class="z" data-g="Sırt" points="290,98 318,138 322,176 304,172 292,138"></polygon><polygon class="z" data-g="Sırt" points="370,98 342,138 338,176 356,172 368,138"></polygon><rect class="z" data-g="Sırt" x="318" y="176" width="24" height="28" rx="6"></rect><ellipse class="z" data-g="Bacak" cx="312" cy="226" rx="19" ry="20" transform="rotate(0 312 226)"></ellipse><ellipse class="z" data-g="Bacak" cx="348" cy="226" rx="19" ry="20" transform="rotate(0 348 226)"></ellipse><ellipse class="z" data-g="Bacak" cx="308" cy="300" rx="18" ry="50" transform="rotate(3 308 300)"></ellipse><ellipse class="z" data-g="Bacak" cx="352" cy="300" rx="18" ry="50" transform="rotate(-3 352 300)"></ellipse><ellipse class="z" data-g="Bacak" cx="308" cy="402" rx="14" ry="36" transform="rotate(0 308 402)"></ellipse><ellipse class="z" data-g="Bacak" cx="352" cy="402" rx="14" ry="36" transform="rotate(0 352 402)"></ellipse><text class="zt" x="330" y="516">Arka</text></svg></div><div class="chips" id="ch-plan"><button class="chip" data-g="Göğüs" aria-pressed="false">Göğüs</button><button class="chip" data-g="Sırt" aria-pressed="false">Sırt</button><button class="chip" data-g="Bacak" aria-pressed="false">Bacak</button><button class="chip" data-g="Omuz" aria-pressed="false">Omuz</button><button class="chip" data-g="Kol" aria-pressed="false">Kol</button><button class="chip" data-g="Karın" aria-pressed="false">Karın</button></div></div><div class="wn"><button class="btn" data-w="next" data-ws="plan">İleri</button></div></div><div class="stp" id="st-plan-2" hidden=""><h3>Haftada kaç gün</h3><div class="form" style="margin:0 0 4px"><label>Haftada kaç gün<select id="pn"><option value="3">3 gün</option><option value="4" selected="">4 gün</option><option value="5">5 gün</option></select></label></div><div class="wn"><button class="btn alt" data-w="back" data-ws="plan">Geri</button><button class="btn" data-w="next" data-ws="plan">İleri</button></div></div><div class="stp" id="st-plan-3" hidden=""><h3>Seviye ve yer</h3><div class="form" style="margin:0 0 4px"><label>Seviye<select id="pl"><option value="1">Başlangıç</option><option value="2">Orta</option><option value="3">İleri</option></select></label><label>Yer<select id="pe"><option value="salon">Spor salonu</option><option value="ev">Ev (dumbbell ve vücut ağırlığı)</option></select></label></div><div class="wn"><button class="btn alt" data-w="back" data-ws="plan">Geri</button><button class="btn" id="pgo">Programı oluştur</button></div></div><div class="stp" id="st-plan-4" hidden=""><div id="rs-plan"><button class="btn alt" id="psave">Programlarıma kaydet</button><div class="days" id="pres"><p class="note">Önce kas gruplarını seç.</p></div></div><div class="wn"><button class="btn alt" data-w="back" data-ws="plan">Geri</button><button class="btn alt" data-w="reset" data-ws="plan">Baştan başla</button></div></div></div> </section>
+<section id="v-supp" hidden=""><h2 class="pg">Takviyeler</h2><p class="lead">Önce uyku, beslenme ve düzenli antrenman. Takviye yalnızca küçük bir ekstradır.</p><div class="sup" id="sup"><div class="sc"><h3>Kreatin monohidrat</h3><span class="ev">Güçlü kanıt</span><dl><dt>Ne işe yarar</dt><dd>Kaslarda enerji (ATP) yenilenmesini destekler. Güç, sprint ve ağırlık antrenmanı performansını ve kas kazanımını artırabilir.</dd><dt>Doz</dt><dd>Günde 3–5 g</dd><dt>Zamanlama</dt><dd>Gün içinde herhangi bir saatte, düzenli al.</dd><dt>Not</dt><dd>En çok araştırılan takviye. İlk haftalarda 1–2 kg su tutulumu normaldir. Böbrek hastalığın varsa önce doktora danış.</dd></dl></div><div class="sc"><h3>Whey protein</h3><span class="ev">Güçlü kanıt</span><dl><dt>Ne işe yarar</dt><dd>Hızlı sindirilen bir protein kaynağıdır. Günlük protein ihtiyacını tamamlayarak kas onarımını ve gelişimini destekler.</dd><dt>Doz</dt><dd>Porsiyon başına 20–30 g</dd><dt>Zamanlama</dt><dd>Antrenman sonrası ya da öğün arasında.</dd><dt>Not</dt><dd>Yemeklerle protein hedefine ulaşamadığında pratik bir yoldur, zorunlu değildir. Laktoz hassasiyetinde izolat ya da bitkisel protein seç.</dd></dl></div><div class="sc"><h3>Kafein</h3><span class="ev">Güçlü kanıt</span><dl><dt>Ne işe yarar</dt><dd>Uyanıklığı, odaklanmayı ve dayanıklılığı artırır, yorgunluk hissini azaltır.</dd><dt>Doz</dt><dd>3–6 mg/kg, günde en fazla yaklaşık 400 mg</dd><dt>Zamanlama</dt><dd>Antrenmandan 30–60 dakika önce.</dd><dt>Not</dt><dd>Düşük dozla başla. Uykuyu, kalp çarpıntısını ve kaygıyı etkileyebilir; akşam geç saatte alma.</dd></dl></div><div class="sc"><h3>Omega-3 (balık yağı)</h3><span class="ev o">Sınırlı kanıt</span><dl><dt>Ne işe yarar</dt><dd>EPA ve DHA kalp ve damar sağlığını destekler, iltihabi süreçlere katkı sağlayabilir. Kas performansına etkisi sınırlıdır.</dd><dt>Doz</dt><dd>Günde yaklaşık 1–2 g EPA+DHA</dd><dt>Zamanlama</dt><dd>Yemekle birlikte.</dd><dt>Not</dt><dd>Haftada 2 porsiyon yağlı balık yiyorsan gerekmeyebilir. Kan sulandırıcı kullanıyorsan doktora danış.</dd></dl></div><div class="sc"><h3>D vitamini</h3><span class="ev o">Duruma bağlı</span><dl><dt>Ne işe yarar</dt><dd>Kemik sağlığı, kas fonksiyonu ve bağışıklık için gerekir. Eksikliği varsa düzeltir.</dd><dt>Doz</dt><dd>Doz kan testine göre belirlenir</dd><dt>Zamanlama</dt><dd>Yağlı bir öğünle.</dd><dt>Not</dt><dd>Eksiklik varsa faydalıdır. Kendi başına yüksek doz alma, önce kan testi yaptır.</dd></dl></div><div class="sc"><h3>Magnezyum</h3><span class="ev o">Duruma bağlı</span><dl><dt>Ne işe yarar</dt><dd>Kas ve sinir fonksiyonu, enerji üretimi ve uyku kalitesi için gereklidir. Eksiklikte kramp ve yorgunluğa yardımcı olabilir.</dd><dt>Doz</dt><dd>Eksiklikte genelde günde 200–400 mg</dd><dt>Zamanlama</dt><dd>Akşam.</dd><dt>Not</dt><dd>Fazlası ishale yol açabilir. Böbrek hastalığında doktora danış.</dd></dl></div><div class="sc"><h3>Beta-alanin</h3><span class="ev o">Orta kanıt</span><dl><dt>Ne işe yarar</dt><dd>Kastaki karnosin düzeyini artırarak 1–4 dakika süren yoğun efor sırasında yorgunluğu geciktirebilir.</dd><dt>Doz</dt><dd>Günde 3,2–6,4 g, 1,6 g’ı geçmeyen dozlara bölerek</dd><dt>Zamanlama</dt><dd>Gün içine yay; etkisi birkaç hafta düzenli kullanınca birikir.</dd><dt>Not</dt><dd>1–4 dakika süren zorlu setlerde faydalı olabilir. Karıncalanma sık görülen zararsız bir etkidir.</dd></dl></div><div class="sc"><h3>L-sitrülin</h3><span class="ev o">Sınırlı kanıt</span><dl><dt>Ne işe yarar</dt><dd>Nitrik oksit üretimini destekleyerek kan akışına katkı sağlayabilir. Tekrar sayısı ve dayanıklılıkta küçük bir artış görülebilir.</dd><dt>Doz</dt><dd>Günde 6–8 g</dd><dt>Zamanlama</dt><dd>Antrenmandan yaklaşık 60 dakika önce.</dd><dt>Not</dt><dd>Pompa ve dayanıklılık etkisi için kullanılır; sonuçlar tutarlı değil.</dd></dl></div><div class="sc"><h3>Kolajen</h3><span class="ev o">Sınırlı kanıt</span><dl><dt>Ne işe yarar</dt><dd>Tendon, bağ doku ve eklemlerin yapısına katkı sağlayabilir. Kas yapımında whey kadar etkili değildir.</dd><dt>Doz</dt><dd>Günde 10–15 g</dd><dt>Zamanlama</dt><dd>Antrenmandan 30–60 dakika önce, C vitaminiyle.</dd><dt>Not</dt><dd>Tendon ve eklem sağlığına etkisi araştırılıyor; kanıt henüz sınırlı.</dd></dl></div><div class="sc"><h3>Kazein protein</h3><span class="ev">Güçlü kanıt</span><dl><dt>Ne işe yarar</dt><dd>Yavaş sindirilir ve uzun süre amino asit sağlar. Gece ya da uzun açlık öncesi proteini tamamlamak için uygundur.</dd><dt>Doz</dt><dd>Porsiyon başına 25–40 g</dd><dt>Zamanlama</dt><dd>Geceleri ya da uzun süre acıkacağın zamanlarda.</dd><dt>Not</dt><dd>Yavaş sindirilen proteindir. Asıl önemli olan toplam günlük proteindir, whey’e belirgin bir üstünlüğü yoktur.</dd></dl></div><div class="sc"><h3>Çinko</h3><span class="ev o">Duruma bağlı</span><dl><dt>Ne işe yarar</dt><dd>Bağışıklık, hormon üretimi ve yara iyileşmesi için gerekli bir mineraldir. Eksikse toparlanmaya yardımcı olur.</dd><dt>Doz</dt><dd>Eksiklikte genelde günde 8–15 mg, yetişkin üst sınırı 40 mg</dd><dt>Zamanlama</dt><dd>Yemekle birlikte.</dd><dt>Not</dt><dd>Uzun süre yüksek doz bakır eksikliğine yol açabilir. Eksiklikten şüpheleniyorsan test yaptır.</dd></dl></div><div class="sc"><h3>Elektrolit (sodyum)</h3><span class="ev o">Duruma bağlı</span><dl><dt>Ne işe yarar</dt><dd>Terle kaybedilen sodyumu yerine koyar ve sıvı dengesini korur. Uzun antrenmanlarda kramp ve performans düşüşünü azaltabilir.</dd><dt>Doz</dt><dd>Ürün etiketindeki doz, sıvıyla birlikte</dd><dt>Zamanlama</dt><dd>Uzun ve çok terlediğin antrenman sırasında.</dd><dt>Not</dt><dd>60 dakikadan kısa antrenmanlarda genelde gerekmez. Tansiyon sorunun varsa doktora danış.</dd></dl></div><div class="sc"><h3>Pancar suyu (nitrat)</h3><span class="ev o">Sınırlı kanıt</span><dl><dt>Ne işe yarar</dt><dd>Nitrat vücutta nitrik oksite dönüşür. Kasların oksijeni daha verimli kullanmasına yardımcı olup dayanıklılığı artırabilir.</dd><dt>Doz</dt><dd>Yaklaşık 500 ml ya da 6–8 mmol nitrat</dd><dt>Zamanlama</dt><dd>Antrenmandan 2–3 saat önce.</dd><dt>Not</dt><dd>Daha çok dayanıklılık antrenmanlarında araştırıldı. İdrar renginin kırmızılaşması normaldir.</dd></dl></div><div class="sc"><h3>Ashwagandha</h3><span class="ev o">Sınırlı kanıt</span><dl><dt>Ne işe yarar</dt><dd>Stres düzeyini ve uyku kalitesini desteklemek için kullanılan bitkisel bir takviyedir. Toparlanmaya etkisi sınırlıdır.</dd><dt>Doz</dt><dd>Günde 300–600 mg standardize ekstrakt</dd><dt>Zamanlama</dt><dd>Gün içinde, yemekle.</dd><dt>Not</dt><dd>Stres ve toparlanma için kullanılır; kanıt sınırlı. Hamilelikte, tiroid ve karaciğer sorunlarında kullanma, doktora danış.</dd></dl></div></div><div class="res" id="supn"><h4>Kanıtı zayıf ya da gereksiz olanlar</h4><p class="note">BCAA (protein yeterliyse ek faydası az), yağ yakıcılar ve testosteron destekleyiciler. Sonuncular riskli olabilir. Takviyelerde bağımsız laboratuvar testi yaptırmış, güvenilir markaları seç.</p><div class="msg">Bu bilgiler genel amaçlıdır. Hamileysen, ilaç kullanıyorsan ya da bir hastalığın varsa takviye almadan önce doktora danış.</div></div></section>
+<section id="v-auth" hidden=""><div id="authbox" style="padding:26px 0 40px"></div></section>
+<section id="v-prof" hidden=""><div class="res" id="profbox" style="max-width:900px"></div></section>
+<footer>Bu sayfadaki bilgiler genel eğitim amaçlıdır. Ağrı hissedersen hareketi bırak ve bir antrenöre ya da sağlık uzmanına danış.</footer>
+</div>
+
+<dialog id="dlg" aria-labelledby="dt">
+<div class="dh"><h2 id="dt"></h2><button class="x" id="cl" aria-label="Kapat">✕</button></div>
+<div class="db" id="dbody"></div>
+</dialog>
+
+<script>
+var LV=["","Başlangıç","Orta","İleri"];
+var D=[
+{n:"Squat",k:"Bacak",e:"Barbell",l:2,m:"Ön bacak, kalça, core",s:["Ayaklar omuz genişliğinde, parmaklar hafif dışa bakar.","Göğsü dik tut, derin nefes al ve karnını sık.","Kalçanı geriye ve aşağı it; kalçan dizlerinle aynı seviyeye gelene kadar in.","Tüm ayak tabanından, özellikle topuklarından iterek kalk."],h:["Dizlerin içe çökmesi","Topukların yerden kalkması","Belin yuvarlanması"],r:"3 set × 5–8 tekrar (barbell), 3 set × 10–12 tekrar (vücut ağırlığı)"},
+{n:"Rumen deadlift",k:"Bacak",e:"Barbell",l:2,m:"Arka bacak, kalça, bel",s:["Barı kalçanın önünde tut, dizlerin hafif bükük olsun.","Kalçanı geriye it; bar bacaklarına yakın kayarak iner.","Arka bacağında gerilim hissedince dur, sırtın düz kalsın.","Kalçanı öne iterek ayağa kalk."],h:["Belin yuvarlanması","Barın vücuttan uzaklaşması"],r:"3 set × 8–10 tekrar"},
+{n:"Lunge",k:"Bacak",e:"Vücut ağırlığı",l:1,m:"Ön bacak, kalça",s:["Dik dur ve ileri doğru geniş bir adım at.","Arka dizin yere yaklaşana kadar in, gövden dik kalsın.","Ön ayağının topuğundan iterek başlangıca dön, sonra bacak değiştir."],h:["Adımın çok kısa olması","Ön dizin içe çökmesi"],r:"3 set × her bacakta 8–10 tekrar"},
+{n:"Bench press",k:"Göğüs",e:"Barbell",l:2,m:"Göğüs, ön omuz, arka kol",s:["Sırt üstü yat, kürek kemiklerini birbirine sık, ayakların yerde olsun.","Barı omuz genişliğinden biraz geniş tut.","Barı göğsünün alt kısmına kontrollü indir.","Kollarını uzatarak yukarı it."],h:["Kalçanın bench’ten kalkması","Barı göğüste sektirmek","Bileklerin geriye kırılması"],r:"3 set × 6–10 tekrar. Ağır çalışırken yanında yardımcı bulun."},
+{n:"Şınav",k:"Göğüs",e:"Vücut ağırlığı",l:1,m:"Göğüs, omuz, arka kol, core",s:["Eller omuzların altında biraz geniş, vücut baştan topuğa düz.","Dirsekler gövdeden yaklaşık 45° açıyla, göğsün yere yaklaşana kadar in.","Yerden iterek başlangıca dön."],h:["Belin çökmesi","Dirseklerin yana tam açılması"],r:"3 set × yapabildiğin kadar tekrar. Zorsa dizlerin yerde ya da eller yüksek zeminde başla."},
+{n:"Barfiks",k:"Sırt",e:"Vücut ağırlığı",l:2,m:"Sırt, arka omuz, ön kol",s:["Bara omuz genişliğinden biraz geniş tut, omuzlarını aşağı çek.","Dirseklerini yere doğru çekerek çenen bara gelene kadar yüksel.","Kontrollü şekilde tam aşağı in."],h:["Sallanarak yükselmek","Tam aşağı inmemek"],r:"3 set × 4–8 tekrar. Başlangıçta lastik bant ya da asistanlı makine kullan."},
+{n:"Dumbbell row",k:"Sırt",e:"Dumbbell",l:1,m:"Sırt, arka omuz, biceps",s:["Bir elin ve dizin bench üzerinde, sırtın yere paralel ve düz.","Dumbbell’ı kalçana doğru, dirseği gövdene yakın çek.","Üstte kürek kemiğini sık, sonra yavaşça indir."],h:["Gövdeyi döndürmek","Omzu kulağa doğru kaldırmak"],r:"3 set × her kolda 10–12 tekrar"},
+{n:"Omuz press",k:"Omuz",e:"Dumbbell",l:1,m:"Omuz, arka kol",s:["Otur ya da ayakta dur; dumbbell’lar omuz hizasında, bilekler düz.","Başının üstüne doğru it, kolları tam uzat.","Omuz hizasına kontrollü indir."],h:["Belin aşırı kavislenmesi","Dirseklerin çok geride kalması"],r:"3 set × 8–12 tekrar"},
+{n:"Yan raise",k:"Omuz",e:"Dumbbell",l:1,m:"Yan omuz",s:["Hafif dumbbell’larla dik dur, dirsekler hafif bükük.","Kolları yanlara omuz hizasına kadar kaldır.","Yavaşça indir."],h:["Ağırlığı sallayarak kaldırmak","Omuzları kulaklara doğru çekmek"],r:"3 set × 12–15 tekrar, hafif ağırlıkla"},
+{n:"Biceps curl",k:"Kol",e:"Dumbbell",l:1,m:"Biceps",s:["Dirseklerini gövdene sabitle.","Dumbbell’ı omzuna doğru kıvır ve üstte kasını sık.","Yavaşça aşağı indir."],h:["Gövdeyi sallamak","Dirsekleri öne taşımak"],r:"3 set × 10–12 tekrar"},
+{n:"Triceps pushdown",k:"Kol",e:"Kablo",l:1,m:"Arka kol",s:["Kabloya yakın dur, dirseklerin gövdene yapışık olsun.","Kolları aşağıda tamamen uzat.","Dirsekleri oynatmadan yavaşça yukarı çık."],h:["Dirseklerin açılması","Gövdenin ağırlığıyla itmek"],r:"3 set × 10–15 tekrar"},
+{n:"Plank",k:"Karın",e:"Vücut ağırlığı",l:1,m:"Karın, core, omuz",s:["Dirsekler omuzların altında, vücut baştan topuğa düz bir çizgi.","Karnını ve kalçanı sık, normal nefes al.","Pozisyonu bozmadan beklet."],h:["Belin çökmesi","Kalçanın yukarı kalkması"],r:"3 set × 20–45 saniye"},
+{n:"Leg press",k:"Bacak",e:"Makine",l:1,m:"Ön bacak, kalça",s:["Sırtını ve kalçanı koltuğa yasla, ayakların platformda omuz genişliğinde olsun.","Platformu dizler neredeyse düzleşene kadar it, dizleri kilitleme.","Dizlerini göğsüne doğru kontrollü indir, kalçan koltuktan kalkmasın."],h:["Dizleri tamamen kilitlemek","Kalçanın koltuktan kalkması","Dizlerin içe çökmesi"],r:"3 set × 10–12 tekrar"},
+{n:"Leg extension",k:"Bacak",e:"Makine",l:1,m:"Ön bacak",s:["Diz ekseni makinenin eksenine hizalı olsun, pedi ayak bileğinin üstüne yerleştir.","Bacaklarını uzat ve üstte kasını bir an sık.","Yavaşça indir."],h:["Ağırlığı savurmak","Kalçayı koltuktan kaldırmak"],r:"3 set × 12–15 tekrar"},
+{n:"Leg curl",k:"Bacak",e:"Makine",l:1,m:"Arka bacak",s:["Diz ekseni makinenin eksenine hizalı olsun, pedi baldırının altına yerleştir.","Topuklarını kalçana doğru çek ve arka bacağını sık.","Kontrollü şekilde bırak."],h:["Kalçayı kaldırmak","Ağır seçip sallanmak"],r:"3 set × 10–15 tekrar"},
+{n:"Hip thrust",k:"Bacak",e:"Barbell",l:2,m:"Kalça, arka bacak",s:["Üst sırtını bench’e yasla, bar kalça kıvrımında (ped kullan), ayakların yerde olsun.","Kalçanı yukarı it; üstte gövden dizden omuza düz bir çizgi oluştursun.","Üstte kalça kaslarını sık, kontrollü in."],h:["Belin aşırı kavislenmesi","Dizlerin içe kapanması"],r:"3 set × 8–12 tekrar"},
+{n:"Baldır makinesi",k:"Bacak",e:"Makine",l:1,m:"Baldır",s:["Ayak parmak uçlarını platforma yerleştir, topuklar boşta kalsın.","Topuklarını olabildiğince yukarı kaldır.","Yavaşça alta in ve gerilmeyi hisset."],h:["Hareket açıklığını kısaltmak","Sıçrayarak yapmak"],r:"4 set × 12–15 tekrar"},
+{n:"Chest press makinesi",k:"Göğüs",e:"Makine",l:1,m:"Göğüs, ön omuz, arka kol",s:["Koltuğu tutaçlar göğüs hizasında olacak şekilde ayarla, sırtını yasla.","Tutaçları kollar uzanana kadar it, dirsekleri kilitleme.","Göğüste gerilimi koruyarak yavaşça geri dön."],h:["Omuzların öne yuvarlanması","Ağırlık plakalarını sektirmek"],r:"3 set × 8–12 tekrar"},
+{n:"Incline dumbbell press",k:"Göğüs",e:"Dumbbell",l:2,m:"Üst göğüs, ön omuz, arka kol",s:["Bench’i yaklaşık 30° eğime ayarla, dumbbell’ları göğüs hizasında tut.","Yukarı doğru it ve kolları üstte uzat.","Kontrollü şekilde indir."],h:["Eğimi çok dik yapıp omuza yüklenmek","Dirseklerin aşırı açılması"],r:"3 set × 8–12 tekrar"},
+{n:"Dips",k:"Kol",e:"Vücut ağırlığı",l:2,m:"Arka kol, alt göğüs",s:["Paralel barlarda kollarını düz tut, omuzların aşağıda olsun.","Dirseklerini bükerek omuzların dirsek hizasına gelene kadar in.","İtip kollarını uzat."],h:["Omuzları çok derine indirmek","Dirsekleri yana açmak"],r:"3 set × 6–10 tekrar. Asistanlı dips makinesiyle başlayabilirsin."},
+{n:"Lat pulldown",k:"Sırt",e:"Makine",l:1,m:"Sırt, biceps",s:["Dizlerini pede sabitle, barı omuzdan biraz geniş tut.","Göğsünü hafif yukarı aç ve barı üst göğsüne doğru çek.","Barı kontrollü şekilde yukarı bırak."],h:["Barı ense arkasına çekmek","Gövdeyi geriye savurmak"],r:"3 set × 8–12 tekrar"},
+{n:"Seated cable row",k:"Sırt",e:"Kablo",l:1,m:"Orta sırt, biceps, arka omuz",s:["Otur, ayaklarını yasla ve sırtını dik tut.","Tutacağı karnına doğru çek, kürek kemiklerini birbirine sık.","Kollarını yavaşça uzat."],h:["Belin yuvarlanması","Gövdeyle ileri geri sallanmak"],r:"3 set × 10–12 tekrar"},
+{n:"Omuz press makinesi",k:"Omuz",e:"Makine",l:1,m:"Omuz, arka kol",s:["Koltuğu tutaçlar omuz hizasında olacak şekilde ayarla.","Başının üstüne doğru it, dirsekleri kilitleme.","Omuz hizasına kontrollü in."],h:["Belin kavislenmesi","Omuzları kulaklara çekmek"],r:"3 set × 8–12 tekrar"},
+{n:"Face pull",k:"Omuz",e:"Kablo",l:1,m:"Arka omuz, üst sırt",s:["İpi yüz hizasına ayarla ve iki ucundan tut.","İpi yüzüne doğru, dirsekler yüksekte çek; uçlar kulaklarına gelsin.","Kontrollü şekilde bırak."],h:["Ağır seçip gövdeyi sallamak","Dirsekleri düşürmek"],r:"3 set × 12–15 tekrar"},
+{n:"Hammer curl",k:"Kol",e:"Dumbbell",l:1,m:"Biceps, ön kol",s:["Avuç içleri birbirine bakacak şekilde dumbbell’ları tut.","Dirseklerini sabit tutarak omuzuna doğru kıvır.","Yavaşça indir."],h:["Gövdeyi sallamak","Dirsekleri öne taşımak"],r:"3 set × 10–12 tekrar"},
+{n:"Cable crunch",k:"Karın",e:"Kablo",l:1,m:"Karın",s:["İpi başının yanında tutarak diz çök.","Karnını sıkarak gövdeni yere doğru kıvır, kalçan sabit kalsın.","Kontrollü şekilde yukarı çık."],h:["Kalçayla çekmek","Çok ağır seçmek"],r:"3 set × 12–15 tekrar"},
+{n:"Incline bench press",k:"Göğüs",e:"Barbell",l:2,m:"Üst göğüs, ön omuz, arka kol",s:["Bench’i yaklaşık 30° eğime ayarla, kürek kemiklerini sık.","Barı omuz genişliğinden biraz geniş tutup üst göğsüne indir.","Kontrollü şekilde yukarı it."],h:["Eğimi çok dik yapıp omuza yüklenmek","Barı göğüste sektirmek"],r:"3 set × 6–10 tekrar. Ağır çalışırken yardımcı bulun."},
+{n:"Dumbbell fly",k:"Göğüs",e:"Dumbbell",l:1,m:"Göğüs",s:["Sırt üstü yat, dumbbell’ları göğsünün üstünde tut, dirsekler hafif bükük.","Kolları yanlara doğru yay çizerek aç, göğsünde gerilimi hisset.","Aynı yayı izleyerek başlangıca dön."],h:["Dirsekleri tamamen düzleştirmek","Çok ağır seçip omzu zorlamak"],r:"3 set × 10–12 tekrar, hafif ağırlıkla"},
+{n:"Pec deck",k:"Göğüs",e:"Makine",l:1,m:"Göğüs, ön omuz",s:["Koltuğu tutaçlar göğüs hizasında olacak şekilde ayarla, sırtını yasla.","Dirsekler hafif bükük, kolları önde birleştir ve göğsünü sık.","Omuzda gerilme hissetmeden yavaşça aç."],h:["Omuzların öne yuvarlanması","Ağırlığı hızla çarptırmak"],r:"3 set × 12–15 tekrar"},
+{n:"Cable crossover",k:"Göğüs",e:"Kablo",l:2,m:"Göğüs, ön omuz",s:["İki makara arasında dur, gövden hafif öne eğik olsun.","Kolları yay çizerek önde birleştir ve göğsünü sık.","Kontrollü şekilde başlangıca dön."],h:["Gövdeyle sallanarak çekmek","Dirsekleri kilitlemek"],r:"3 set × 12–15 tekrar"},
+{n:"Deadlift",k:"Sırt",e:"Barbell",l:2,m:"Bel, kalça, arka bacak, üst sırt",s:["Bar ayak ortasının üstünde, ayaklar kalça genişliğinde dur ve barı kavra.","Göğsünü aç, karnını sık ve sırtını düz tut.","Yeri iterek kalk; bar bacaklarına yakın kalsın ve üstte kalçanı sık.","Aynı yolu izleyerek kontrollü şekilde bırak."],h:["Belin yuvarlanması","Barın vücuttan uzaklaşması","Kalçanın göğüsten önce yükselmesi"],r:"3 set × 4–6 tekrar. Formu bozmadan ağırlığı yavaş artır."},
+{n:"Barbell row",k:"Sırt",e:"Barbell",l:2,m:"Sırt, arka omuz, biceps",s:["Dizler hafif bükük, kalçadan öne eğil; sırtın düz kalsın.","Barı göbeğine doğru çek, dirsekleri gövdene yakın tut.","Üstte kürek kemiklerini sık, kontrollü indir."],h:["Sallanarak çekmek","Belin yuvarlanması"],r:"3 set × 6–10 tekrar"},
+{n:"Hyperextension",k:"Sırt",e:"Makine",l:1,m:"Alt sırt, kalça, arka bacak",s:["Pedi kalça kıvrımının altına ayarla, kolları göğsünde çapraz yap.","Sırtını düz tutarak belden öne doğru kontrollü in.","Gövdeni baştan topuğa düz çizgi olana kadar kaldır."],h:["Üstte beli aşırı geriye bükmek","Hızlı ve sallanarak yapmak"],r:"3 set × 10–15 tekrar"},
+{n:"Goblet squat",k:"Bacak",e:"Dumbbell",l:1,m:"Ön bacak, kalça, core",s:["Dumbbell’ı göğsünde dikey tut, ayaklar omuz genişliğinde.","Göğsün dik, kalçanı aşağı ve geriye doğru indir.","Topuklarından iterek kalk."],h:["Topukların yerden kalkması","Gövdenin fazla öne eğilmesi"],r:"3 set × 10–12 tekrar"},
+{n:"Bulgarian split squat",k:"Bacak",e:"Dumbbell",l:2,m:"Ön bacak, kalça",s:["Arka ayağını bench’e koy, ön ayağını yeterince öne al.","Ön uyluğun yere yaklaşana kadar dikey in.","Ön topuğundan iterek kalk."],h:["Ön ayağın bench’e çok yakın olması","Ön dizin içe çökmesi"],r:"3 set × her bacakta 8–10 tekrar"},
+{n:"Hack squat",k:"Bacak",e:"Makine",l:2,m:"Ön bacak, kalça",s:["Omuzlarını pedlerin altına yerleştir, ayakları platformun ortasına omuz genişliğinde koy.","Uyluklar yere paralel olana kadar kontrollü in.","Topuklarından iterek kalk, dizleri kilitleme."],h:["Dizlerin içe çökmesi","Yarım hareketle yapmak"],r:"3 set × 8–12 tekrar"},
+{n:"Barbell omuz press",k:"Omuz",e:"Barbell",l:2,m:"Omuz, arka kol, üst sırt",s:["Barı köprücük kemiğinin üstünde tut, kalçanı ve karnını sık.","Barı dikey olarak başının üstüne it, başını hafifçe geri alıp öne al.","Kontrollü şekilde köprücük kemiğine indir."],h:["Belin aşırı kavislenmesi","Barı öne doğru itmek"],r:"3 set × 5–8 tekrar"},
+{n:"Arnold press",k:"Omuz",e:"Dumbbell",l:2,m:"Omuz, arka kol",s:["Dumbbell’ları göğsünün önünde avuç içleri sana bakacak şekilde tut.","Yukarı iterken avuçlarını dışa doğru çevir.","Aynı hareketi tersine yaparak indir."],h:["Sallayarak itmek","Belin kavislenmesi"],r:"3 set × 8–12 tekrar"},
+{n:"Arka omuz makinesi",k:"Omuz",e:"Makine",l:1,m:"Arka omuz, üst sırt",s:["Göğsünü pede yasla, kolları öne uzatıp tutaçları tut.","Dirsekler hafif bükük, kolları yanlara ve geriye aç.","Kontrollü şekilde başlangıca dön."],h:["Omuzları kulağa çekmek","Ağırlığı sallayarak çekmek"],r:"3 set × 12–15 tekrar"},
+{n:"Barbell curl",k:"Kol",e:"Barbell",l:1,m:"Biceps",s:["Barı omuz genişliğinde, avuç içleri yukarı bakacak şekilde tut.","Dirsekleri gövdene sabitleyerek barı omuzlarına doğru kıvır.","Yavaşça indir."],h:["Gövdeyi sallamak","Dirsekleri öne taşımak"],r:"3 set × 8–12 tekrar"},
+{n:"Preacher curl",k:"Kol",e:"Makine",l:1,m:"Biceps",s:["Kollarını pedin üstüne yerleştir, tutaçları kavra.","Barı omuzlarına doğru kıvır ve üstte sık.","Yavaşça indir, dirsekleri sertçe kilitleme."],h:["Dirsekleri pedden kaldırmak","Ağırlığı hızla bırakmak"],r:"3 set × 10–12 tekrar"},
+{n:"Skull crusher",k:"Kol",e:"Barbell",l:2,m:"Arka kol",s:["Sırt üstü yat, barı göğsünün üstünde kollarını uzatarak tut.","Sadece dirsekleri bükerek barı alnının hizasına indir.","Dirsekleri sabit tutarak kolları uzat."],h:["Dirseklerin yana açılması","Çok ağır seçmek, EZ bar ve yardımcı kullan"],r:"3 set × 8–12 tekrar"},
+{n:"Overhead triceps extension",k:"Kol",e:"Dumbbell",l:1,m:"Arka kol",s:["Tek dumbbell’ı iki elinle başının üstünde tut.","Dirsekleri bükerek dumbbell’ı başının arkasına indir.","Dirsekleri sabit tutarak kolları uzat."],h:["Dirseklerin yana açılması","Belin kavislenmesi"],r:"3 set × 10–12 tekrar"},
+{n:"Hanging leg raise",k:"Karın",e:"Vücut ağırlığı",l:2,m:"Alt karın, kalça fleksörleri",s:["Bara asıl, omuzlarını aşağı çek.","Bacaklarını kalça hizasına ya da daha yukarı kaldır.","Sallanmadan kontrollü indir."],h:["Sallanarak momentum kullanmak","Belin kavislenmesi"],r:"3 set × 8–12 tekrar. Zorsa dizlerini bükerek başla."},
+{n:"Russian twist",k:"Karın",e:"Vücut ağırlığı",l:1,m:"Karın, yan karın",s:["Otur, gövdeni hafif geriye yatır ve ellerini önde birleştir.","Omuzlarla birlikte gövdeni sağa ve sola çevir.","Sırtını yuvarlamadan kontrollü tekrar et."],h:["Sadece kolları sallamak","Sırtın yuvarlanması"],r:"3 set × her yana 10–15 tekrar"},
+{n:"Dead bug",k:"Karın",e:"Vücut ağırlığı",l:1,m:"Karın, core",s:["Sırt üstü yat, kollar yukarı, dizler 90° bükük.","Karşı kol ve bacağı yavaşça uzat; belin yere yapışık kalsın.","Başlangıca dön ve tarafı değiştir."],h:["Belin yerden kalkması","Çok hızlı yapmak"],r:"3 set × her tarafta 8–10 tekrar"},
+{n:"Front squat",k:"Bacak",e:"Barbell",l:3,m:"Ön bacak, kalça, core",s:["Barı ön omuzların üzerinde tut, dirsekleri yüksek kaldır.","Gövdeni dik tutarak kalçanı aşağı ve geriye indir.","Topuklarından iterek, dirsekleri düşürmeden kalk."],h:["Dirseklerin düşmesi","Topukların yerden kalkması"],r:"3 set × 4–6 tekrar"},
+{n:"Pistol squat",k:"Bacak",e:"Vücut ağırlığı",l:3,m:"Ön bacak, kalça, denge",s:["Tek bacak üzerinde dur, diğer bacağını öne uzat.","Kontrollü şekilde en aşağıya kadar çök.","Topuğundan iterek tek bacakla kalk."],h:["Topuğun yerden kalkması","Dizin içe çökmesi"],r:"3 set × her bacakta 3–6 tekrar. İlk başta destek alabilirsin."},
+{n:"Nordic hamstring curl",k:"Bacak",e:"Vücut ağırlığı",l:3,m:"Arka bacak",s:["Diz çök, ayak bileklerini bir yere sabitle.","Kalçanı açık tutarak gövdeni çok yavaşça öne bırak.","Ellerinle karşıla ve kendini geri it."],h:["Kalçada bükülmek","Hızla düşmek"],r:"3 set × 3–6 tekrar"},
+{n:"Paused bench press",k:"Göğüs",e:"Barbell",l:3,m:"Göğüs, ön omuz, arka kol",s:["Barı göğsüne indir ve 1–2 saniye hareketsiz bekle.","Gerginliğini koruyarak barı patlayıcı şekilde yukarı it.","Her tekrarı aynı çizgide yap."],h:["Barı göğüste gevşetmek","Barı sektirmek"],r:"3 set × 3–5 tekrar. Yanında yardımcı bulun."},
+{n:"Archer push-up",k:"Göğüs",e:"Vücut ağırlığı",l:3,m:"Göğüs, omuz, arka kol",s:["Elleri çok geniş açarak şınav pozisyonu al.","Gövdeni bir ele doğru indir, diğer kol düz kalsın.","Yukarı it ve tarafı değiştir."],h:["Kalçanın dönmesi","İki kolu da bükmek"],r:"3 set × her tarafta 4–8 tekrar"},
+{n:"Ağırlıklı barfiks",k:"Sırt",e:"Vücut ağırlığı",l:3,m:"Sırt, biceps",s:["Kemere ek ağırlık tak ya da dumbbell’ı ayaklarının arasında tut.","Omuzlarını aşağı çekerek çenen barın üzerine gelene kadar yükselt.","Kollar tam uzanana kadar yavaşça in."],h:["Sallanarak çekmek","Tam inmemek"],r:"3 set × 3–6 tekrar"},
+{n:"Pendlay row",k:"Sırt",e:"Barbell",l:3,m:"Sırt, alt sırt, arka omuz",s:["Bar yerde, gövden yere paralel ve sırtın düz.","Barı patlayıcı şekilde alt göğsüne çek.","Barı yere bırak ve her tekrara sıfırdan başla."],h:["Gövdenin yukarı kalkması","Sırtın yuvarlanması"],r:"3 set × 5–8 tekrar"},
+{n:"Push press",k:"Omuz",e:"Barbell",l:3,m:"Omuz, arka kol, bacak",s:["Barı ön omuzların üzerinde tut, dizlerini hafifçe bük.","Bacaklarından patlayıcı itip barı başının üstüne çıkar.","Kolları tam uzat ve kontrollü indir."],h:["Dizleri çok bükmek","Barı öne doğru itmek"],r:"3 set × 3–5 tekrar"},
+{n:"Handstand push-up",k:"Omuz",e:"Vücut ağırlığı",l:3,m:"Omuz, arka kol, üst sırt",s:["Duvara yüzünü dönük, eller yerde ters dur.","Başını kontrollü şekilde yere yaklaştır.","Kolları uzatarak geri it."],h:["Belin kavislenmesi","Dirsekleri çok açmak"],r:"3 set × 3–6 tekrar. Önce pike şınav ile hazırlan."},
+{n:"Close-grip bench press",k:"Kol",e:"Barbell",l:3,m:"Arka kol, göğüs",s:["Barı omuz genişliğinden biraz dar tut.","Dirsekleri gövdene yakın tutarak barı alt göğsüne indir.","Kolları uzatarak yukarı it."],h:["Tutuşu çok dar yapıp bilekleri zorlamak","Dirsekleri açmak"],r:"3 set × 6–8 tekrar"},
+{n:"Zottman curl",k:"Kol",e:"Dumbbell",l:3,m:"Biceps, ön kol",s:["Avuçlar yukarı bakacak şekilde dumbbell’ları omuza kıvır.","Üstte avuçlarını aşağı çevir.","Bu tutuşla yavaşça indir, altta tekrar çevir."],h:["Sallanmak","Hızlı indirmek"],r:"3 set × 8–10 tekrar"},
+{n:"Ab wheel rollout",k:"Karın",e:"Vücut ağırlığı",l:3,m:"Karın, core, omuz",s:["Diz çök, tekerleği ellerinle tut ve karnını sık.","Kolları düz tutarak tekerleği öne doğru yuvarla.","Belin çökmeden dur ve karın kaslarıyla geri çek."],h:["Belin çökmesi","Kalçanın önce hareket etmesi"],r:"3 set × 6–10 tekrar. Kısa menzille başla."},
+{n:"Dragon flag",k:"Karın",e:"Vücut ağırlığı",l:3,m:"Karın, core",s:["Bench’e uzan, başının arkasından sağlam bir yere tutun.","Vücudunu omuzların üzerinde düz bir çizgi olacak şekilde kaldır.","Düz tutarak çok yavaşça indir."],h:["Kalçada bükülmek","Kontrolsüz düşmek"],r:"3 set × 3–5 tekrar"}
+];
+var K=["Hepsi","Göğüs","Sırt","Bacak","Omuz","Kol","Karın"],cur="Hepsi";
+var $=function(i){return document.getElementById(i)};
+function tiles(){
+  $("tiles").innerHTML=K.map(function(k){
+    var c=k==="Hepsi"?D.length:D.filter(function(d){return d.k===k}).length;
+    return '<button class="tile" data-k="'+k+'" aria-pressed="'+(k===cur)+'"><b>'+k+'</b><span>'+c+' hareket</span></button>';
+  }).join("");
+}
+function list(){
+  var q=$("q").value.trim().toLocaleLowerCase("tr"),lv=+$("lv").value,eq=$("eq").value;
+  var r=D.filter(function(d){return (cur==="Hepsi"||d.k===cur)&&(!lv||d.l===lv)&&(!eq||d.e===eq)&&(!q||d.n.toLocaleLowerCase("tr").indexOf(q)>-1)});
+  $("count").textContent=r.length+" hareket";
+  $("grid").innerHTML=r.length?r.map(function(d){
+    var i=D.indexOf(d);
+    return '<button class="card" data-i="'+i+'"><h3>'+d.n+'</h3><div class="tags"><span class="tag">'+d.k+'</span><span class="tag">'+d.e+'</span></div><div class="lvl"><span class="bars" aria-hidden="true"><s class="on"></s><s class="'+(d.l>1?'on':'')+'"></s><s class="'+(d.l>2?'on':'')+'"></s></span>'+LV[d.l]+'</div></button>';
+  }).join(""):'<div class="empty">Bu filtreyle hareket bulunamadı. Seviyeyi ya da kas grubunu değiştir.</div>';
+}
+function open(i){
+  var d=D[i];
+  $("dt").textContent=d.n;
+  
+  // VİDEO & GIF MANTIĞI: 
+  var mediaHtml = d.v 
+    ? '<video class="video" autoplay loop muted playsinline style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:8px; border:2px solid var(--accent); padding:0; background:#000; box-shadow:0 8px 16px rgba(0,0,0,0.2);"><source src="'+d.v+'" type="video/mp4"><img src="'+d.v+'" style="width:100%; border-radius:8px;"></video>'
+    : '<div class="video" style="background:var(--surface); color:var(--ink); display:flex; flex-direction:column; justify-content:center; align-items:center; gap:12px; padding:40px 14px; border: 1.5px dashed var(--mute);">'
+    + '<span style="font-size:2.5rem; text-shadow:0 4px 10px rgba(0,0,0,0.2);">🎥</span>'
+    + '<b style="font-size:1.1rem">'+d.n+' formunu izle</b>'
+    
+    + '</div>';
+
+  $("dbody").innerHTML= mediaHtml
+   +'<div class="tags" style="margin-top:14px;"><span class="tag">'+d.k+'</span><span class="tag">'+d.e+'</span><span class="tag">'+LV[d.l]+'</span></div>'
+   +'<h4>Çalışan kaslar</h4>'+mmap(d.n)+'<p style="margin:0">'+d.m+'</p>'
+   +'<h4>Nasıl yapılır</h4><ol>'+d.s.map(function(x){return "<li>"+x+"</li>"}).join("")+'</ol>'
+   +'<h4>Sık yapılan hatalar</h4><ul>'+d.h.map(function(x){return "<li>"+x+"</li>"}).join("")+'</ul>'
+   +'<div class="rx"><b>Set ve tekrar:</b> '+d.r+'</div>'+favBtn(d.n);
+   
+  $("dlg").showModal();
+}
+$("tiles").addEventListener("click",function(e){var b=e.target.closest(".tile");if(!b)return;cur=b.dataset.k;tiles();list()});
+$("grid").addEventListener("click",function(e){var b=e.target.closest(".card");if(b)open(+b.dataset.i)});
+$("q").addEventListener("input",list);$("lv").addEventListener("change",list);
+$("cl").addEventListener("click",function(){$("dlg").close()});
+$("dlg").addEventListener("click",function(e){if(e.target===this)this.close()});
+var ST=null;try{ST=window.localStorage}catch(e){}
+var MEM=null,PL=null;
+function ld(){try{var r=ST.getItem("df_u");return r?JSON.parse(r):MEM}catch(e){return MEM}}
+var U=ld();
+function sv(){MEM=U;try{if(U)ST.setItem("df_u",JSON.stringify(U));else ST.removeItem("df_u")}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function nav(){$("acctBtn").textContent=U?U.name.split(" ")[0]:"Üye ol"}
+function view(v){
+  ["moves","plan","diet","supp","acct"].forEach(function(x){$("v-"+x).hidden=x!==v});
+  document.querySelectorAll(".nav button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.v===v))});
+  if(v==="acct")acct();
+  if(v==="diet")$("dgate").innerHTML=U?"":'<div class="msg">Programı oluşturmak için önce <button class="btn alt" data-v="acct">üye ol</button>.</div>';
+  window.scrollTo(0,0);
+}
+function acct(){
+  var el=$("acctbox");
+  if(!U){el.innerHTML='<p class="note">Üye olunca favori hareketlerini ve diyet programını kaydedebilirsin.</p><div class="form"><label>Ad<input id="rn" maxlength="40" autocomplete="given-name"></label><label>E-posta<input id="re" type="email" autocomplete="email"></label></div><p><button class="btn" id="reg">Üye ol</button></p><p class="note" id="rm">Bu bir prototip: bilgiler yalnızca bu cihazın tarayıcısında durur, şifre ve sunucu yoktur. Gerçek sitede üyelik bir WordPress eklentisiyle yapılır.</p>';return}
+  var p=U.plan;
+  el.innerHTML='<h3 style="margin:8px 0 0">'+esc(U.name)+'</h3><p class="note" style="margin:0 0 14px">'+esc(U.email)+'</p>'
+   +'<h4>Favori hareketler</h4>'+(U.favs.length?'<ul>'+U.favs.map(function(n){return "<li>"+esc(n)+"</li>"}).join("")+'</ul>':'<p class="note">Henüz yok. Bir hareketi açıp favorilere ekle.</p>')
+   +'<h4>Kayıtlı diyet programı</h4>'+(p?'<p>'+p.kcal+' kcal, '+p.pr+' g protein, '+p.carb+' g karbonhidrat, '+p.fat+' g yağ</p>':'<p class="note">Henüz yok. Diyet sayfasında bir program oluşturup kaydet.</p>')
+   +'<p><button class="btn alt" id="out">Çıkış yap</button></p>';
+}
+function favBtn(n){return U?'<p><button class="btn alt" id="fav" data-n="'+n+'">'+(U.favs.indexOf(n)>-1?"Favorilerden çıkar":"Favorilere ekle")+'</button></p>':'<p class="note">Favorilere eklemek için üye ol.</p>'}
+var GM={"Squat":{p:["quads","glutes"],s:["hams","abs"]},"Rumen deadlift":{p:["hams","glutes"],s:["lowback"]},"Lunge":{p:["quads","glutes"],s:["hams"]},"Bench press":{p:["chest"],s:["delt","triceps"]},"Şınav":{p:["chest"],s:["delt","triceps","abs"]},"Barfiks":{p:["back"],s:["biceps","traps"]},"Dumbbell row":{p:["back"],s:["biceps","delt"]},"Omuz press":{p:["delt"],s:["triceps","traps"]},"Yan raise":{p:["delt"],s:["traps"]},"Biceps curl":{p:["biceps"],s:[]},"Triceps pushdown":{p:["triceps"],s:[]},"Plank":{p:["abs"],s:["lowback","delt"]}};
+function mmap(n){
+  var g=GM[n]||{p:[],s:[]};
+  function c(k){return "m"+(g.p.indexOf(k)>-1?" p":g.s.indexOf(k)>-1?" s":"")}
+  function e(k,x,y,rx,ry){return '<ellipse class="'+c(k)+'" cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'"/>'}
+  var s='<svg class="mm" viewBox="0 0 400 256" role="img" aria-label="Çalışan kasları gösteren vücut şeması">';
+  [0,200].forEach(function(o){
+    s+='<circle class="b" cx="'+(o+100)+'" cy="22" r="14"/><rect class="b" x="'+(o+72)+'" y="44" width="56" height="96" rx="18"/><rect class="b" x="'+(o+48)+'" y="56" width="16" height="86" rx="8"/><rect class="b" x="'+(o+136)+'" y="56" width="16" height="86" rx="8"/><rect class="b" x="'+(o+76)+'" y="138" width="48" height="24" rx="8"/><rect class="b" x="'+(o+74)+'" y="156" width="23" height="78" rx="10"/><rect class="b" x="'+(o+103)+'" y="156" width="23" height="78" rx="10"/>';
+  });
+  s+=e("delt",64,62,11,10)+e("delt",136,62,11,10)+e("chest",86,78,14,12)+e("chest",114,78,14,12)+e("biceps",56,90,7,17)+e("biceps",144,90,7,17)+'<rect class="'+c("abs")+'" x="90" y="96" width="20" height="40" rx="5"/>'+e("quads",85.5,184,10,26)+e("quads",114.5,184,10,26);
+  s+=e("delt",264,62,11,10)+e("delt",336,62,11,10)+'<polygon class="'+c("traps")+'" points="300,46 278,60 300,88 322,60"/><polygon class="'+c("back")+'" points="276,70 298,90 298,126 282,112"/><polygon class="'+c("back")+'" points="324,70 302,90 302,126 318,112"/>'+e("triceps",256,90,7,17)+e("triceps",344,90,7,17)+'<rect class="'+c("lowback")+'" x="288" y="126" width="24" height="14" rx="4"/>'+e("glutes",286,152,13,11)+e("glutes",314,152,13,11)+e("hams",285.5,190,10,24)+e("hams",314.5,190,10,24)+e("calves",285.5,224,8,10)+e("calves",314.5,224,8,10);
+  s+='<text class="t" x="100" y="252" text-anchor="middle">Önden</text><text class="t" x="300" y="252" text-anchor="middle">Arkadan</text></svg>';
+  return s+'<div class="leg"><span><i style="background:var(--accent)"></i>Ana kas</span><span><i style="background:var(--chalk)"></i>Yardımcı kas</span></div>';
+}
+function st(v,l){return '<div class="stat"><b>'+v+'</b><span>'+l+'</span></div>'}
+function calc(){
+  var out=$("dres");
+  if(!U){out.innerHTML='<div class="msg">Programı oluşturmak için önce üye ol.</div>';return}
+  var a=+$("da").value,sx=$("ds").value,h=+$("dh").value,w=+$("dw").value,ac=+$("dc").value,g=$("dg").value;
+  if(!(a>=18&&a<=80&&h>=120&&h<=230&&w>=35&&w<=250)){out.innerHTML='<div class="msg">Değerleri kontrol et: yaş 18–80, boy 120–230 cm, kilo 35–250 kg olmalı.</div>';return}
+  var bmi=w/Math.pow(h/100,2),bmr=10*w+6.25*h-5*a+(sx==="e"?5:-161),note="";
+  if(g==="ver"&&bmi<18.5){g="koru";note='<div class="msg">Beden kitle indeksin düşük aralıkta olduğu için kilo verme programı önermiyorum. Kalori hedefin kilonu koruyacak şekilde hesaplandı.</div>'}
+  var kcal=bmr*ac+(g==="ver"?-450:g==="kas"?300:0);
+  kcal=Math.round(Math.max(kcal,bmr,1200)/10)*10;
+  var pr=Math.round(Math.min(w,110)*(g==="ver"?1.8:g==="kas"?2:1.6)),fat=Math.round(kcal*.27/9),carb=Math.max(0,Math.round((kcal-pr*4-fat*9)/4));
+  var cat=bmi<18.5?"Düşük":bmi<25?"Normal":bmi<30?"Fazla kilolu":"Obez";
+  PL={kcal:kcal,pr:pr,carb:carb,fat:fat};
+  var M=[["Kahvaltı",.25,"2 yumurta, beyaz peynir, tam buğday ekmeği, domates, salatalık, zeytin"],["Öğle",.3,"Izgara tavuk ya da köfte, bulgur pilavı, mevsim salata, yoğurt"],["Ara öğün",.15,"Yoğurt ya da kefir, bir meyve, bir avuç ceviz veya badem"],["Akşam",.3,"Fırında balık ya da mercimek/nohut yemeği, sebze yemeği, ayran"]];
+  out.innerHTML=note+'<div class="stats">'+st(bmi.toFixed(1),"BKİ ("+cat+")")+st(kcal,"kcal / gün")+st(pr+" g","protein")+st(carb+" g","karbonhidrat")+st(fat+" g","yağ")+st((w*.035).toFixed(1)+" L","su / gün")+'</div>'
+   +M.map(function(m){return '<div class="meal"><h4>'+m[0]+', yaklaşık '+Math.round(kcal*m[1]/10)*10+' kcal</h4><span class="note">'+m[2]+'</span></div>'}).join("")
+   +'<p class="note">Porsiyonları kalori hedefine göre ayarla. BKİ kas kütlesini hesaba katmaz. Bu program genel bilgi amaçlıdır; kronik hastalığın, hamileliğin ya da özel bir durumun varsa bir diyetisyene danış.</p><p><button class="btn" id="dsave">Programı kaydet</button></p>';
+}
+document.addEventListener("click",function(e){
+  var t=e.target,b=t.closest("[data-v]");
+  if(b){view(b.dataset.v);return}
+  var id=t.id;
+  if(id==="reg"){var n=$("rn").value.trim(),m=$("re");if(!n||!m.value||!m.checkValidity()){$("rm").textContent="Adını ve geçerli bir e-posta adresini yaz.";return}U={name:n,email:m.value.trim(),favs:[],plan:null};sv();nav();acct();return}
+  if(id==="out"){U=null;sv();nav();acct();return}
+  if(id==="fav"){var n2=t.dataset.n,i=U.favs.indexOf(n2);if(i>-1)U.favs.splice(i,1);else U.favs.push(n2);sv();t.textContent=i>-1?"Favorilere ekle":"Favorilerden çıkar";return}
+  if(id==="dgo"){calc();return}
+  if(id==="dsave"&&U&&PL){U.plan=PL;sv();t.textContent="Kaydedildi";t.disabled=true}
+});
+Object.assign(GM,{"Leg press":{p:["quads","glutes"],s:["hams"]},"Leg extension":{p:["quads"],s:[]},"Leg curl":{p:["hams"],s:["calves"]},"Hip thrust":{p:["glutes"],s:["hams"]},"Baldır makinesi":{p:["calves"],s:[]},"Chest press makinesi":{p:["chest"],s:["delt","triceps"]},"Incline dumbbell press":{p:["chest"],s:["delt","triceps"]},"Dips":{p:["triceps"],s:["chest","delt"]},"Lat pulldown":{p:["back"],s:["biceps","traps"]},"Seated cable row":{p:["back"],s:["biceps","traps","delt"]},"Omuz press makinesi":{p:["delt"],s:["triceps"]},"Face pull":{p:["delt"],s:["traps","back"]},"Hammer curl":{p:["biceps"],s:[]},"Cable crunch":{p:["abs"],s:[]}});
+var SPL={3:[["Tam vücut A",["Bacak","Göğüs","Sırt","Omuz","Karın"]],["Tam vücut B",["Bacak","Sırt","Göğüs","Kol","Karın"]],["Tam vücut C",["Bacak","Omuz","Göğüs","Sırt","Kol"]]],4:[["Üst vücut",["Göğüs","Sırt","Omuz","Kol","Kol"]],["Alt vücut",["Bacak","Bacak","Bacak","Bacak","Karın"]],["Üst vücut",["Sırt","Göğüs","Omuz","Kol","Kol"]],["Alt vücut",["Bacak","Bacak","Bacak","Bacak","Karın"]]],5:[["İtiş: göğüs ve omuz",["Göğüs","Göğüs","Omuz","Omuz","Kol"]],["Çekiş: sırt ve kol",["Sırt","Sırt","Sırt","Kol","Kol"]],["Bacak",["Bacak","Bacak","Bacak","Bacak","Karın"]],["Üst vücut",["Göğüs","Sırt","Omuz","Kol","Kol"]],["Alt vücut ve karın",["Bacak","Bacak","Bacak","Karın","Karın"]]]};
+var DYS={3:[0,2,4],4:[0,1,3,4],5:[0,1,2,3,4]},DN=["Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi","Pazar"];
+function mkplan(){
+  var n=+$("pn").value,lv=+$("pl").value,home=$("pe").value==="ev",used={},sp=SPL[n],html="";
+  function ok(d){return d.l<=lv&&(!home||d.e==="Vücut ağırlığı"||d.e==="Dumbbell")}
+  for(var i=0;i<7;i++){
+    var j=DYS[n].indexOf(i);
+    if(j<0){html+='<div class="day rest"><h4>'+DN[i]+'</h4><p class="note" style="margin:0">Dinlenme ya da 30 dakika hafif yürüyüş.</p></div>';continue}
+    var pk=[];
+    sp[j][1].forEach(function(g){
+      var c=[];D.forEach(function(d,x){if(d.k===g&&ok(d)&&pk.indexOf(x)<0)c.push(x)});
+      if(!c.length)return;
+      used[g]=used[g]||0;pk.push(c[used[g]%c.length]);used[g]++;
+    });
+    html+='<div class="day"><h4>'+DN[i]+': '+sp[j][0]+'</h4><ol>'+pk.map(function(x){return '<li><button class="lk" data-o="'+x+'">'+D[x].n+'</button><br><span class="note">'+D[x].r.split(". ")[0]+'</span></li>'}).join("")+'</ol></div>';
+  }
+  $("pres").innerHTML=html+'<p class="note" style="grid-column:1/-1">Antrenmandan önce 5–10 dakika ısın. Her hareketin sonunda 1–2 tekrar daha yapabileceğin bir ağırlık seç ve her hafta tekrarı ya da ağırlığı biraz artır. Ağrı hissedersen dur.</p>';
+}
+var SUP=[["Kreatin monohidrat","Güçlü kanıt",0,"Günde 3–5 g","Gün içinde herhangi bir saatte, düzenli al.","En çok araştırılan takviye. İlk haftalarda 1–2 kg su tutulumu normaldir. Böbrek hastalığın varsa önce doktora danış."],["Whey protein","Güçlü kanıt",0,"Porsiyon başına 20–30 g","Antrenman sonrası ya da öğün arasında.","Yemeklerle protein hedefine ulaşamadığında pratik bir yoldur, zorunlu değildir. Laktoz hassasiyetinde izolat ya da bitkisel protein seç."],["Kafein","Güçlü kanıt",0,"3–6 mg/kg, günde en fazla yaklaşık 400 mg","Antrenmandan 30–60 dakika önce.","Düşük dozla başla. Uykuyu, kalp çarpıntısını ve kaygıyı etkileyebilir; akşam geç saatte alma."],["Omega-3 (balık yağı)","Sınırlı kanıt",1,"Günde yaklaşık 1–2 g EPA+DHA","Yemekle birlikte.","Haftada 2 porsiyon yağlı balık yiyorsan gerekmeyebilir. Kan sulandırıcı kullanıyorsan doktora danış."],["D vitamini","Duruma bağlı",1,"Doz kan testine göre belirlenir","Yağlı bir öğünle.","Eksiklik varsa faydalıdır. Kendi başına yüksek doz alma, önce kan testi yaptır."],["Magnezyum","Duruma bağlı",1,"Eksiklikte genelde günde 200–400 mg","Akşam.","Fazlası ishale yol açabilir. Böbrek hastalığında doktora danış."]];
+function renderSupp(){
+  $("sup").innerHTML=SUP.map(function(s){return '<div class="sc"><h3>'+s[0]+'</h3><span class="ev'+(s[2]?' o':'')+'">'+s[1]+'</span><dl><dt>Ne işe yarar</dt><dd>'+((USE||{})[s[0]]||"")+'</dd><dt>Doz</dt><dd>'+s[3]+'</dd><dt>Zamanlama</dt><dd>'+s[4]+'</dd><dt>Not</dt><dd>'+s[5]+'</dd></dl></div>'}).join("");
+  $("supn").innerHTML='<h4>Kanıtı zayıf ya da gereksiz olanlar</h4><p class="note">BCAA (protein yeterliyse ek faydası az), yağ yakıcılar ve testosteron destekleyiciler. Sonuncular riskli olabilir. Takviyelerde bağımsız laboratuvar testi yaptırmış, güvenilir markaları seç.</p><div class="msg">Bu bilgiler genel amaçlıdır. Hamileysen, ilaç kullanıyorsan ya da bir hastalığın varsa takviye almadan önce doktora danış.</div>';
+}
+document.addEventListener("click",function(e){var t=e.target,o=t.closest("[data-o]");if(o){open(+o.dataset.o);return}if(t.id==="pgo")mkplan()});
+$("eq").addEventListener("change",list);
+mkplan();renderSupp();
+var USERS={},SES=null,AM="in";
+try{USERS=JSON.parse(ST.getItem("df_users")||"{}");SES=ST.getItem("df_ses")}catch(e){}
+U=SES&&USERS[SES]||null;
+function persist(){try{ST.setItem("df_users",JSON.stringify(USERS));if(SES)ST.setItem("df_ses",SES);else ST.removeItem("df_ses")}catch(e){}}
+function sv(){persist()}
+async function hp(p,s){try{var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s+p));return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")}catch(e){return btoa(unescape(encodeURIComponent(s+p)))}}
+function nav(){
+  var el=$("prof");
+  if(!U){el.innerHTML='<button class="btn alt" data-v="auth" data-m="in">Giriş yap</button><button class="btn" data-v="auth" data-m="up">Üye ol</button>';return}
+  el.innerHTML='<button class="av" id="avb" aria-haspopup="true" aria-expanded="false" aria-label="Profil menüsü">'+esc(U.name.charAt(0).toUpperCase())+'</button><div class="pm" id="pm" hidden><div class="who"><b>'+esc(U.name)+'</b><span class="note">'+esc(U.email)+'</span></div><button data-v="prof">Programlarım</button><button id="lo">Çıkış yap</button></div>';
+}
+function view(v){
+  if(v==="acct")v="auth";
+  if(v==="prof"&&!U)v="auth";
+  ["home","moves","plan","diet","supp","auth","prof"].forEach(function(x){$("v-"+x).hidden=x!==v});
+  document.querySelectorAll(".nav button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.v===v))});
+  if(v==="auth")auth();
+  if(v==="prof")prof();
+  if(v==="diet")$("dgate").innerHTML=U?"":'<div class="msg">Programı oluşturmak için önce <button class="btn alt" data-v="auth">giriş yap</button>.</div>';
+  var pm=$("pm");if(pm)pm.hidden=true;
+  window.scrollTo(0,0);
+}
+function auth(){
+  var up=AM==="up";
+  $("authbox").innerHTML='<div class="auth"><div class="seg"><button data-m="in" aria-pressed="'+!up+'">Giriş yap</button><button data-m="up" aria-pressed="'+up+'">Üye ol</button></div><div class="form" style="grid-template-columns:1fr;margin:0 0 6px">'+(up?'<label>Ad<input id="an" maxlength="40" autocomplete="name"></label>':'')+'<label>E-posta<input id="ae" type="email" autocomplete="email"></label><label>Şifre (en az 6 karakter)<input id="ap" type="password" autocomplete="'+(up?'new-password':'current-password')+'"></label></div><button class="btn" id="asub" style="width:100%">'+(up?'Üye ol':'Giriş yap')+'</button><p class="note" id="am" role="alert" style="min-height:1.4em"></p><p class="note">Bu bir prototip: hesaplar yalnızca bu cihazın tarayıcısında saklanır. Gerçek sitede üyelik WordPress üzerinde güvenli şekilde çalışır.</p></div>';
+}
+async function submit(){
+  var e=$("ae").value.trim().toLowerCase(),p=$("ap").value,m=$("am");
+  if(!/^\S+@\S+\.\S+$/.test(e)||p.length<6){m.textContent="Geçerli bir e-posta yaz ve en az 6 karakterlik bir şifre gir.";return}
+  if(AM==="up"){
+    var n=$("an").value.trim();
+    if(!n){m.textContent="Adını yaz.";return}
+    if(USERS[e]){m.textContent="Bu e-posta ile zaten üyelik var, giriş yapmayı dene.";return}
+    var s=Math.random().toString(36).slice(2);
+    USERS[e]={name:n,email:e,s:s,h:await hp(p,s),favs:[],progs:[]};
+  }else{
+    var u=USERS[e];
+    if(!u||u.h!==(await hp(p,u.s))){m.textContent="E-posta ya da şifre hatalı.";return}
+  }
+  SES=e;U=USERS[e];if(!U.progs)U.progs=[];persist();nav();view("home");
+}
+function prof(){
+  var f=U.favs.map(function(n){var i=D.findIndex(function(d){return d.n===n});return i<0?"":'<button class="lk" data-o="'+i+'" style="margin-right:14px">'+esc(n)+'</button>'}).join("");
+  $("profbox").innerHTML='<h2 class="pg" style="margin-top:10px">Programlarım</h2><p class="note">'+esc(U.name)+', '+esc(U.email)+'</p>'
+   +(U.progs.length?U.progs.map(function(p){return '<details class="pr"><summary><b>'+esc(p.t)+'</b> <span class="note">'+p.d+'</span></summary><div class="pb">'+(p.k==="w"?'<div class="days">'+p.h+'</div>':p.h)+'<p><button class="btn alt" data-del="'+p.id+'">Sil</button></p></div></details>'}).join(""):'<div class="msg">Henüz kayıtlı programın yok. Haftalık program ya da diyet programı oluşturup kaydet.</div>')
+   +'<h3 style="margin:22px 0 8px">Favori hareketler</h3>'+(f||'<p class="note">Henüz yok. Bir hareketi açıp favorilere ekle.</p>');
+}
+function addProg(k,t,h){U.progs.unshift({id:Date.now(),k:k,t:t,h:h,d:new Date().toLocaleDateString("tr-TR")});persist()}
+document.addEventListener("click",function(e){
+  var t=e.target,id=t.id,m=t.closest("[data-m]"),dl=t.closest("[data-del]"),avb=t.closest("#avb");
+  if(avb){var pm=$("pm");pm.hidden=!pm.hidden;avb.setAttribute("aria-expanded",String(!pm.hidden));return}
+  if($("pm")&&!t.closest("#pm"))$("pm").hidden=true;
+  if(m){AM=m.dataset.m;if(!$("v-auth").hidden)auth();return}
+  if(dl){U.progs=U.progs.filter(function(p){return p.id!==+dl.dataset.del});persist();prof();return}
+  if(id==="asub"){submit();return}
+  if(id==="lo"){SES=null;U=null;persist();nav();view("home");return}
+  if(id==="pgo"){$("psave").textContent="Programlarıma kaydet";$("psave").disabled=false;return}
+  if(id==="psave"){
+    if(!U){view("auth");return}
+    addProg("w",$("pn").value+" günlük program, "+$("pl").selectedOptions[0].text.toLowerCase()+", "+$("pe").selectedOptions[0].text.split(" (")[0].toLowerCase(),$("pres").innerHTML);
+    t.textContent="Kaydedildi";t.disabled=true;return
+  }
+  if(id==="dsave"&&U&&PL)addProg("d","Diyet programı, "+PL.kcal+" kcal",'<div class="stats">'+st(PL.kcal,"kcal / gün")+st(PL.pr+" g","protein")+st(PL.carb+" g","karbonhidrat")+st(PL.fat+" g","yağ")+'</div>');
+});
+Object.assign(GM,{"Incline bench press":{p:["chest"],s:["delt","triceps"]},"Dumbbell fly":{p:["chest"],s:["delt"]},"Pec deck":{p:["chest"],s:["delt"]},"Cable crossover":{p:["chest"],s:["delt"]},"Deadlift":{p:["hams","glutes","lowback"],s:["back","traps","quads"]},"Barbell row":{p:["back"],s:["biceps","traps","delt","lowback"]},"Hyperextension":{p:["lowback","glutes"],s:["hams"]},"Goblet squat":{p:["quads","glutes"],s:["abs"]},"Bulgarian split squat":{p:["quads","glutes"],s:["hams"]},"Hack squat":{p:["quads"],s:["glutes"]},"Barbell omuz press":{p:["delt"],s:["triceps","traps"]},"Arnold press":{p:["delt"],s:["triceps"]},"Arka omuz makinesi":{p:["delt"],s:["traps","back"]},"Barbell curl":{p:["biceps"],s:[]},"Preacher curl":{p:["biceps"],s:[]},"Skull crusher":{p:["triceps"],s:[]},"Overhead triceps extension":{p:["triceps"],s:[]},"Hanging leg raise":{p:["abs"],s:["delt"]},"Russian twist":{p:["abs"],s:[]},"Dead bug":{p:["abs"],s:["lowback"]}});
+$("hs1").textContent=D.length;$("hs2").textContent=new Set(D.map(function(d){return d.k})).size;$("hs3").textContent=new Set(D.map(function(d){return d.e})).size;
+var GRP=["Göğüs","Sırt","Bacak","Omuz","Kol","Karın"],HS=null,PS=[],WZ={diet:1,plan:1},WN={diet:3,plan:3};
+function fig(cx,bk,sel){
+  function z(g){return 'class="z'+(sel.indexOf(g)>-1?' on':'')+'" data-g="'+g+'"'}
+  function E(g,dx,dy,rx,ry,rt){return [-1,1].map(function(m){return '<ellipse '+z(g)+' cx="'+(cx+m*dx)+'" cy="'+dy+'" rx="'+rx+'" ry="'+ry+'" transform="rotate('+(-m*rt)+' '+(cx+m*dx)+' '+dy+')"/>'}).join("")}
+  function P(g,pts){return [-1,1].map(function(m){return '<polygon '+z(g)+' points="'+pts.map(function(p){return (cx+m*p[0])+","+p[1]}).join(" ")+'"/>'}).join("")}
+  function N(dx,dy,rx,ry){return [-1,1].map(function(m){return '<ellipse class="nz" cx="'+(cx+m*dx)+'" cy="'+dy+'" rx="'+rx+'" ry="'+ry+'"/>'}).join("")}
+  var s='<ellipse class="nz" cx="'+cx+'" cy="32" rx="17" ry="22"/><rect class="nz" x="'+(cx-8)+'" y="52" width="16" height="16"/>'+N(80,236,7,12)+N(24,492,12,8)+N(22,bk?352:348,10,9)+'<polygon class="nz" points="'+(cx-26)+',198 '+(cx+26)+',198 '+(cx+14)+',232 '+(cx-14)+',232"/>';
+  s+=E("Omuz",50,98,16,16,0)+E("Kol",62,140,10,26,8)+E("Kol",72,192,9,28,10);
+  if(!bk){
+    s+=P("Sırt",[[9,64],[38,82],[22,86],[9,74]])+P("Göğüs",[[2,86],[34,86],[40,108],[28,124],[2,120]])+P("Karın",[[18,128],[32,134],[30,184],[20,196],[17,160]]);
+    for(var r=0;r<3;r++)s+='<rect '+z("Karın")+' x="'+(cx-15)+'" y="'+(128+r*21)+'" width="13" height="19" rx="4"/><rect '+z("Karın")+' x="'+(cx+2)+'" y="'+(128+r*21)+'" width="13" height="19" rx="4"/>';
+    s+=E("Bacak",22,284,19,58,3)+E("Bacak",23,410,13,42,0);
+  }else{
+    s+='<polygon '+z("Sırt")+' points="'+cx+',64 '+(cx-38)+',86 '+cx+',134 '+(cx+38)+',86"/>'+P("Sırt",[[40,98],[12,138],[8,176],[26,172],[38,138]])+'<rect '+z("Sırt")+' x="'+(cx-12)+'" y="176" width="24" height="28" rx="6"/>';
+    s+=E("Bacak",18,226,19,20,0)+E("Bacak",22,300,18,50,3)+E("Bacak",22,402,14,36,0);
+  }
+  return s+'<text class="zt" x="'+cx+'" y="516">'+(bk?"Arka":"Ön")+'</text>';
+}
+function drawMap(w){
+  var sel=w==="home"?(HS?[HS]:[]):PS;
+  $("bm-"+w).innerHTML='<svg viewBox="0 0 440 524" role="img" aria-label="Vücut şeması, kas grubu seçimi">'+fig(110,0,sel)+fig(330,1,sel)+'</svg>';
+  $("ch-"+w).innerHTML=w==="home"?(HS?'<span class="chip" aria-pressed="true">'+HS+'</span>':'<span style="color:#9aa3ae;font-size:.92rem;padding:8px 0">Bir kasa dokun</span>'):GRP.map(function(g){return '<button class="chip" data-g="'+g+'" aria-pressed="'+(sel.indexOf(g)>-1)+'">'+g+'</button>'}).join("");
+}
+function homeEx(){
+  var el=$("mex");
+  if(!HS){el.innerHTML='<div class="msg">Bir kas grubuna dokun; hareketlerini ve nasıl yapıldıklarını burada gör.</div>';return}
+  var L=[];D.forEach(function(d,i){if(d.k===HS)L.push(i)});
+  el.innerHTML='<h3 style="margin:0 0 10px;font-family:\'Barlow Condensed\',\'Arial Narrow\',sans-serif;font-size:2rem;line-height:1">'+HS+' <span class="note" style="font-family:inherit;font-size:.95rem">'+L.length+' hareket</span></h3>'
+   +L.map(function(i){var d=D[i];return '<details class="pr"><summary><b>'+d.n+'</b> <span class="note">'+d.e+', '+LV[d.l]+'</span></summary><div class="pb"><ol>'+d.s.map(function(x){return "<li>"+x+"</li>"}).join("")+'</ol><p style="margin:10px 0 4px"><b>Sık hatalar:</b> '+d.h.join(", ")+'.</p><p style="margin:0 0 8px"><b>Set ve tekrar:</b> '+d.r+'</p><button class="lk" data-o="'+i+'">Kas haritasıyla gör</button></div></details>'}).join("");
+}
+function mkplan(){
+  if(!PS||!PS.length){$("pres").innerHTML='<p class="note">Önce kas gruplarını seç.</p>';return}
+  var n=+$("pn").value,lv=+$("pl").value,home=$("pe").value==="ev",used={},html="",pt=0;
+  var S=GRP.filter(function(g){return PS.indexOf(g)>-1}),per=Math.max(1,Math.min(S.length,Math.round(S.length*(n>=4?2:1)/n))),ne=per===1?4:per===2?3:2;
+  function ok(d){return d.l<=lv&&(!home||d.e==="Vücut ağırlığı"||d.e==="Dumbbell")}
+  for(var i=0;i<7;i++){
+    if(DYS[n].indexOf(i)<0){html+='<div class="day rest"><h4>'+DN[i]+'</h4><p class="note" style="margin:0">Dinlenme ya da 30 dakika hafif yürüyüş.</p></div>';continue}
+    var gs=[],pk=[];
+    for(var k=0;k<per;k++)gs.push(S[(pt+k)%S.length]);
+    pt+=per;
+    gs.forEach(function(g){
+      var c=[];D.forEach(function(d,x){if(d.k===g&&ok(d))c.push(x)});if(lv===3)c.sort(function(a,b){return D[b].l-D[a].l});
+      used[g]=used[g]||0;
+      for(var q=0;q<ne&&q<c.length;q++)pk.push(c[(used[g]+q)%c.length]);
+      used[g]+=ne;
+    });
+    html+='<div class="day"><h4>'+DN[i]+': '+gs.join(" + ")+'</h4><ol>'+pk.map(function(x){return '<li><button class="lk" data-o="'+x+'">'+D[x].n+'</button><br><span class="note">'+D[x].r.split(". ")[0]+'</span></li>'}).join("")+'</ol></div>';
+  }
+  $("pres").innerHTML=html+'<p class="note" style="grid-column:1/-1">Antrenmandan önce 5–10 dakika ısın. Her hareketin sonunda 1–2 tekrar daha yapabileceğin bir ağırlık seç ve her hafta tekrarı ya da ağırlığı biraz artır. Ağrı hissedersen dur.</p>';
+}
+function showStep(w,n){
+  WZ[w]=n;var N=WN[w],p="";
+  for(var i=1;i<=N+1;i++){$("st-"+w+"-"+i).hidden=i!==n;p+='<i class="'+(i<=n?'on':'')+'"></i>'}
+  $("pg-"+w).innerHTML=p;$("wl-"+w).textContent=n<=N?"Adım "+n+" / "+N:"Sonuç";$("wm-"+w).textContent="";
+}
+function vst(w,n){
+  var msg="";
+  if(w==="diet"&&n===1){var a=+$("da").value,h=+$("dh").value,k=+$("dw").value;if(!(a>=18&&a<=80&&h>=120&&h<=230&&k>=35&&k<=250))msg="Değerleri kontrol et: yaş 18–80, boy 120–230 cm, kilo 35–250 kg olmalı."}
+  if(w==="plan"&&n===1&&!PS.length)msg="En az bir kas grubu seç.";
+  $("wm-"+w).textContent=msg;return !msg;
+}
+function mkwz(w,sec,steps,fin,moves){
+  var S=$(sec),form=S.querySelector(".form"),lb=Array.prototype.slice.call(form.children),N=steps.length,box=document.createElement("div");
+  box.className="wz";
+  box.innerHTML='<div class="pgs" id="pg-'+w+'"></div><p class="wl" id="wl-'+w+'"></p><p class="note" id="wm-'+w+'" role="alert" style="min-height:1.3em;margin:0 0 8px"></p>';
+  steps.forEach(function(s,i){
+    var d=document.createElement("div");d.className="stp";d.id="st-"+w+"-"+(i+1);
+    d.innerHTML='<h3>'+s.t+'</h3>'+(s.html||'<div class="form" style="margin:0 0 4px"></div>');
+    if(s.n){var f=d.querySelector(".form");s.n.forEach(function(k){f.appendChild(lb[k])})}
+    var nv=document.createElement("div");nv.className="wn";
+    nv.innerHTML=(i?'<button class="btn alt" data-w="back" data-ws="'+w+'">Geri</button>':'')+(i<N-1?'<button class="btn" data-w="next" data-ws="'+w+'">İleri</button>':'');
+    if(i===N-1)nv.appendChild($(fin));
+    d.appendChild(nv);box.appendChild(d);
+  });
+  var r=document.createElement("div");r.className="stp";r.id="st-"+w+"-"+(N+1);
+  r.innerHTML='<div id="rs-'+w+'"></div><div class="wn"><button class="btn alt" data-w="back" data-ws="'+w+'">Geri</button><button class="btn alt" data-w="reset" data-ws="'+w+'">Baştan başla</button></div>';
+  box.appendChild(r);
+  form.replaceWith(box);
+  moves.forEach(function(id){$("rs-"+w).appendChild($(id))});
+  showStep(w,1);
+}
+document.addEventListener("click",function(e){
+  var t=e.target,id=t.id,z=t.closest("[data-g]"),wb=t.closest("[data-w]");
+  if(z){
+    var w=z.closest("[data-mp]").dataset.mp,g=z.dataset.g;
+    if(w==="home"){HS=HS===g?null:g;homeEx()}else{var i=PS.indexOf(g);if(i>-1)PS.splice(i,1);else PS.push(g)}
+    drawMap(w);return;
+  }
+  if(wb){
+    var ws=wb.dataset.ws,a=wb.dataset.w,n=WZ[ws];
+    if(a==="next"){if(vst(ws,n))showStep(ws,n+1)}else if(a==="back")showStep(ws,n-1);else showStep(ws,1);
+    return;
+  }
+  if(id==="dgo"){showStep("diet",4);dsup()}
+  if(id==="pgo")showStep("plan",4);
+});
+mkwz("diet","v-diet",[{t:"Kişisel bilgiler",n:[0,1,2,3]},{t:"Aktivite düzeyin",n:[4]},{t:"Hedefin",n:[5]}],"dgo",["dres"]);
+mkwz("plan","v-plan",[{t:"Kas gruplarını seç",html:'<p class="note" style="margin:0 0 10px">Çalışmak istediğin kas gruplarına dokun, birden fazla seçebilirsin.</p><div class="mp" id="mp-plan" data-mp="plan"><div class="bm" id="bm-plan"></div><div class="chips" id="ch-plan"></div></div>'},{t:"Haftada kaç gün",n:[0]},{t:"Seviye ve yer",n:[1,2]}],"pgo",["psave","pres"]);
+function dsup(){
+  var dr=$("dres"),sb=dr.querySelector("#dsave");
+  if(!sb||!PL)return;
+  var g=dr.querySelector(".msg")?"koru":$("dg").value,w=+$("dw").value,kf=Math.min(400,Math.round(w*3)),Y=[],N=[];
+  Y.push(["Whey protein","Yemeklerle günlük protein hedefine ("+PL.pr+" g) ulaşamıyorsan günde 1 porsiyon (20–30 g) ile tamamla. Ulaşabiliyorsan almana gerek yok."]);
+  if(g==="ver"){
+    Y.push(["Kreatin monohidrat (isteğe bağlı)","Günde 3–5 g. Kalori açığında kas kaybını azaltmaya yardımcı olabilir; ilk haftalarda 1–2 kg su tutulumu normaldir."]);
+    Y.push(["Kafein (isteğe bağlı)","Antrenmandan 30–60 dakika önce yaklaşık "+kf+" mg, günde en fazla 400 mg. Uykunu bozuyorsa bırak."]);
+    Y.push(["Omega-3","Haftada 2 porsiyon yağlı balık yemiyorsan günde 1–2 g EPA+DHA."]);
+    N.push("Yağ yakıcılar, detoks çayları, müshil ve idrar söktürücüler: kanıtı zayıf, riskli.");
+    N.push("BCAA: protein hedefine ulaşıyorsan ek faydası az.");
+  }else if(g==="kas"){
+    Y.push(["Kreatin monohidrat (önerilir)","Günde 3–5 g, her gün düzenli."]);
+    Y.push(["Kafein (isteğe bağlı)","Antrenmandan 30–60 dakika önce yaklaşık "+kf+" mg, günde en fazla 400 mg."]);
+    Y.push(["Kilo alma tozu (isteğe bağlı)","Kalori hedefine yemekle ulaşmakta zorlanıyorsan işe yarar; şeker oranına bak."]);
+    N.push("Testosteron destekleyiciler ve pro-hormon ürünler: riskli, kanıtı zayıf.");
+    N.push("BCAA: protein hedefine ulaşıyorsan ek faydası az.");
+  }else{
+    Y.push(["Kreatin monohidrat (isteğe bağlı)","Günde 3–5 g; güç ve kas korumaya yardımcı olabilir."]);
+    Y.push(["D vitamini ve magnezyum","Yalnızca kan testinde eksik çıkarsa, doktor önerisiyle."]);
+    N.push("Yağ yakıcılar ve testosteron destekleyiciler: kanıtı zayıf, riskli.");
+  }
+  var ul='<ul style="margin:6px 0 0;padding-left:1.2rem">';
+  sb.parentNode.insertAdjacentHTML("beforebegin",'<h4 style="margin:18px 0 6px">Takviye önerisi</h4><div class="meal"><h4>Alabilirsin</h4>'+ul+Y.map(function(y){return "<li><b>"+y[0]+":</b> "+y[1]+"</li>"}).join("")+'</ul></div><div class="meal"><h4>Almana gerek yok ya da alma</h4>'+ul+N.map(function(x){return "<li>"+x+"</li>"}).join("")+'</ul></div><p class="note">Hamileysen, ilaç kullanıyorsan ya da bir hastalığın varsa takviyeden önce doktora danış. Doz ve zamanlama için <button class="lk" data-v="supp">Takviyeler</button> sayfasına bak.</p>');
+}
+SUP.push(
+["Beta-alanin","Orta kanıt",1,"Günde 3,2–6,4 g, 1,6 g’ı geçmeyen dozlara bölerek","Gün içine yay; etkisi birkaç hafta düzenli kullanınca birikir.","1–4 dakika süren zorlu setlerde faydalı olabilir. Karıncalanma sık görülen zararsız bir etkidir."],
+["L-sitrülin","Sınırlı kanıt",1,"Günde 6–8 g","Antrenmandan yaklaşık 60 dakika önce.","Pompa ve dayanıklılık etkisi için kullanılır; sonuçlar tutarlı değil."],
+["Kolajen","Sınırlı kanıt",1,"Günde 10–15 g","Antrenmandan 30–60 dakika önce, C vitaminiyle.","Tendon ve eklem sağlığına etkisi araştırılıyor; kanıt henüz sınırlı."],
+["Kazein protein","Güçlü kanıt",0,"Porsiyon başına 25–40 g","Geceleri ya da uzun süre acıkacağın zamanlarda.","Yavaş sindirilen proteindir. Asıl önemli olan toplam günlük proteindir, whey’e belirgin bir üstünlüğü yoktur."],
+["Çinko","Duruma bağlı",1,"Eksiklikte genelde günde 8–15 mg, yetişkin üst sınırı 40 mg","Yemekle birlikte.","Uzun süre yüksek doz bakır eksikliğine yol açabilir. Eksiklikten şüpheleniyorsan test yaptır."],
+["Elektrolit (sodyum)","Duruma bağlı",1,"Ürün etiketindeki doz, sıvıyla birlikte","Uzun ve çok terlediğin antrenman sırasında.","60 dakikadan kısa antrenmanlarda genelde gerekmez. Tansiyon sorunun varsa doktora danış."],
+["Pancar suyu (nitrat)","Sınırlı kanıt",1,"Yaklaşık 500 ml ya da 6–8 mmol nitrat","Antrenmandan 2–3 saat önce.","Daha çok dayanıklılık antrenmanlarında araştırıldı. İdrar renginin kırmızılaşması normaldir."],
+["Ashwagandha","Sınırlı kanıt",1,"Günde 300–600 mg standardize ekstrakt","Gün içinde, yemekle.","Stres ve toparlanma için kullanılır; kanıt sınırlı. Hamilelikte, tiroid ve karaciğer sorunlarında kullanma, doktora danış."]
+);
+var USE={"Kreatin monohidrat":"Kaslarda enerji (ATP) yenilenmesini destekler. Güç, sprint ve ağırlık antrenmanı performansını ve kas kazanımını artırabilir.","Whey protein":"Hızlı sindirilen bir protein kaynağıdır. Günlük protein ihtiyacını tamamlayarak kas onarımını ve gelişimini destekler.","Kafein":"Uyanıklığı, odaklanmayı ve dayanıklılığı artırır, yorgunluk hissini azaltır.","Omega-3 (balık yağı)":"EPA ve DHA kalp ve damar sağlığını destekler, iltihabi süreçlere katkı sağlayabilir. Kas performansına etkisi sınırlıdır.","D vitamini":"Kemik sağlığı, kas fonksiyonu ve bağışıklık için gerekir. Eksikliği varsa düzeltir.","Magnezyum":"Kas ve sinir fonksiyonu, enerji üretimi ve uyku kalitesi için gereklidir. Eksiklikte kramp ve yorgunluğa yardımcı olabilir.","Beta-alanin":"Kastaki karnosin düzeyini artırarak 1–4 dakika süren yoğun efor sırasında yorgunluğu geciktirebilir.","L-sitrülin":"Nitrik oksit üretimini destekleyerek kan akışına katkı sağlayabilir. Tekrar sayısı ve dayanıklılıkta küçük bir artış görülebilir.","Kolajen":"Tendon, bağ doku ve eklemlerin yapısına katkı sağlayabilir. Kas yapımında whey kadar etkili değildir.","Kazein protein":"Yavaş sindirilir ve uzun süre amino asit sağlar. Gece ya da uzun açlık öncesi proteini tamamlamak için uygundur.","Çinko":"Bağışıklık, hormon üretimi ve yara iyileşmesi için gerekli bir mineraldir. Eksikse toparlanmaya yardımcı olur.","Elektrolit (sodyum)":"Terle kaybedilen sodyumu yerine koyar ve sıvı dengesini korur. Uzun antrenmanlarda kramp ve performans düşüşünü azaltabilir.","Pancar suyu (nitrat)":"Nitrat vücutta nitrik oksite dönüşür. Kasların oksijeni daha verimli kullanmasına yardımcı olup dayanıklılığı artırabilir.","Ashwagandha":"Stres düzeyini ve uyku kalitesini desteklemek için kullanılan bitkisel bir takviyedir. Toparlanmaya etkisi sınırlıdır."};
+renderSupp();
+Object.assign(GM,{"Front squat":{p:["quads","glutes"],s:["abs","lowback"]},"Pistol squat":{p:["quads","glutes"],s:["hams","abs"]},"Nordic hamstring curl":{p:["hams"],s:["glutes","calves"]},"Paused bench press":{p:["chest"],s:["delt","triceps"]},"Archer push-up":{p:["chest"],s:["delt","triceps","abs"]},"Ağırlıklı barfiks":{p:["back"],s:["biceps","traps"]},"Pendlay row":{p:["back"],s:["lowback","biceps","traps","delt"]},"Push press":{p:["delt"],s:["triceps","quads","traps"]},"Handstand push-up":{p:["delt"],s:["triceps","traps"]},"Close-grip bench press":{p:["triceps"],s:["chest","delt"]},"Zottman curl":{p:["biceps"],s:[]},"Ab wheel rollout":{p:["abs"],s:["lowback","delt"]},"Dragon flag":{p:["abs"],s:["lowback"]}});
+
+D.push({n:"Bilek curl",k:"Kol",e:"Dumbbell",l:1,m:"Ön kol",s:["Ön kolunu bench üzerinde avuçlar yukarı bakacak şekilde yerleştir, bilek kenardan sarksın.","Bileğini yukarı kıvır ve üstte ön kolunu sık.","Yavaşça indir."],h:["Ön kolu bench’ten kaldırmak","Çok ağır seçip hareket açıklığını kısaltmak"],r:"3 set × 15–20 tekrar"},{n:"Pirinç kovası",k:"Kol",e:"Vücut ağırlığı",l:1,m:"Ön kol, tutuş gücü",s:["Bir kovayı pirinçle doldur ve elini içine göm.","Parmaklarını açıp kapat, bileğini çevir, yumruk yap.","Ön kol yorulana kadar yön değiştirerek devam et."],h:["Çok hızlı çevirip bileği zorlamak","Toparlanmadan her gün yapmak"],r:"3 set × 45–60 saniye, haftada 2–3 gün"});
+GM["Bilek curl"]={p:["forearm"],s:["biceps"]};GM["Pirinç kovası"]={p:["forearm"],s:["biceps"]};
+$("hs1").textContent=D.length;
+var PZ={lpress:[[32,62,42,70,70,92,94,70,120,84,56,84,66,88],[32,62,42,70,70,92,100,80,128,72,56,84,66,88]],lcurl:[[76,28,76,40,80,70,104,72,130,74,90,56,98,70],[76,28,76,40,80,70,104,72,98,100,90,56,98,70]],cpress:[[80,26,80,38,80,70,104,72,106,104,92,52,98,40],[80,26,80,38,80,70,104,72,106,104,98,42,114,38]],spress:[[80,28,80,40,80,72,106,74,108,104,92,50,88,36],[80,28,80,40,80,72,106,74,108,104,82,24,82,8]],pcurl:[[80,26,80,38,80,72,104,74,106,104,100,56,110,74],[80,26,80,38,80,72,104,74,106,104,100,56,96,38]],lat:[[80,32,80,44,80,76,104,78,104,106,86,25,92,6],[80,32,80,44,80,76,104,78,104,106,88,58,98,42]],crow:[[70,32,70,44,60,76,86,72,106,80,86,48,104,52],[70,32,70,44,60,76,86,72,106,80,60,58,76,58]],ccrunch:[[98,36,98,48,96,76,100,100,78,104,108,56,102,42],[124,88,116,80,96,76,100,100,78,104,120,90,112,84]],squat:[[100,16,100,28,100,60,103,83,100,105,110,32,105,26],[112,40,110,52,86,80,116,80,100,105,120,56,113,48]],hinge:[[100,16,100,28,100,60,100,83,100,105,103,45,106,62],[132,50,122,56,84,66,100,86,100,105,124,78,112,98]],press:[[100,16,100,29,100,61,100,83,100,105,108,40,103,26],[102,16,100,29,100,61,100,83,100,105,101,12,101,0]],bench:[[52,58,66,58,104,58,128,56,138,100,66,46,66,30],[52,58,66,58,104,58,128,56,138,100,76,56,68,44]],curl:[[100,16,100,28,100,60,100,83,100,105,102,48,106,64],[100,16,100,28,100,60,100,83,100,105,102,48,114,36]],row:[[134,44,120,50,92,66,100,86,98,105,122,68,122,88],[134,44,120,50,92,66,100,86,98,105,100,60,116,68]],pull:[[100,26,100,36,100,68,98,88,94,106,104,20,106,4],[100,4,100,16,100,48,98,68,94,86,112,22,106,4]],push:[[40,60,52,68,100,82,128,92,150,102,52,86,54,104],[40,86,52,92,100,96,128,100,150,103,64,98,54,104]],core:[[50,98,62,100,100,102,118,84,130,102,66,92,54,92],[72,80,82,86,100,102,118,84,130,102,92,84,100,78]],ext:[[100,16,100,28,100,60,100,83,100,105,104,44,114,38],[100,16,100,28,100,60,100,83,100,105,104,44,106,64]],raise:[[100,16,100,28,100,60,100,83,100,105,102,46,104,64],[100,16,100,28,100,60,100,83,100,105,114,30,128,30]],legx:[[76,28,76,40,80,70,104,72,104,96,90,56,98,70],[76,28,76,40,80,70,104,72,130,74,90,56,98,70]],bridge:[[40,70,50,76,90,98,114,80,120,104,60,90,80,98],[40,70,50,76,90,78,120,78,120,104,60,90,80,98]],calf:[[100,16,100,28,100,60,100,83,100,105,103,45,106,62],[100,10,100,22,100,54,100,77,100,99,103,39,106,56]]};
+function pat(n){n=n.toLowerCase();var R=[[/plank/,"push"],[/face pull|yan raise/,"raise"],[/omuz press makinesi/,"spress"],[/omuz press|arnold|push press|handstand/,"press"],[/triceps|skull|pushdown/,"ext"],[/nordic|deadlift|rumen|hyperext/,"hinge"],[/leg press/,"lpress"],[/leg curl/,"lcurl"],[/extension/,"legx"],[/hip thrust/,"bridge"],[/baldır/,"calf"],[/barfiks/,"pull"],[/pulldown/,"lat"],[/seated cable/,"crow"],[/row/,"row"],[/şınav|push-up|dips/,"push"],[/chest press|pec deck|crossover|arka omuz/,"cpress"],[/bench|fly|incline/,"bench"],[/cable crunch/,"ccrunch"],[/crunch|twist|dead bug|leg raise|rollout|dragon/,"core"],[/preacher/,"pcurl"],[/curl|bilek|pirinç/,"curl"],[/squat|lunge/,"squat"]];for(var i=0;i<R.length;i++)if(R[i][0].test(n))return R[i][1];return"press"}
+function Bp(d,w){return'<path d="'+d+'" stroke="#777" stroke-width="'+w+'" fill="none" stroke-linecap="round"/>'}
+function Rc(x,y,w,h){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="#777"/>'}
+var TIP={db:'<path d="M-9 0H9" stroke="#8a8a8a" stroke-width="3"/><rect x="-13" y="-8" width="6" height="16" rx="2" fill="#333" stroke="#8a8a8a"/><rect x="7" y="-8" width="6" height="16" rx="2" fill="#333" stroke="#8a8a8a"/>',bb:'<path d="M-36 0H36" stroke="#8a8a8a" stroke-width="3"/><rect x="-40" y="-12" width="7" height="24" rx="2" fill="#333" stroke="#8a8a8a"/><rect x="33" y="-12" width="7" height="24" rx="2" fill="#333" stroke="#8a8a8a"/>',bar:'<path d="M-26 0H26" stroke="#8a8a8a" stroke-width="3.5" stroke-linecap="round"/>',grip:'<circle r="4" fill="#8a8a8a"/>',plat:'<rect x="-3" y="-15" width="6" height="30" rx="2" fill="#999"/>',pad:'<circle r="6" fill="#999" stroke="#555"/>',padh:'<rect x="-14" y="-13" width="28" height="8" rx="3" fill="#999"/>'};
+function cfg(d,k){var m=d.e==="Makine"||d.e==="Kablo",c={bg:"",tip:d.e==="Dumbbell"?"db":d.e==="Barbell"?"bb":"",mv:12,anc:null,st:0},seat=Bp("M72 32V72",6)+Rc(64,72,28,6);
+  if(m){c.tip="grip";c.st=1;c.anc=[176,50]}
+  if(k==="lpress"){c.bg=Bp("M30 70L60 98",8)+Bp("M58 106L138 78",3);c.tip="plat";c.mv=8}
+  else if(k==="legx"||k==="lcurl"){c.bg=seat;c.tip="pad";c.mv=8}
+  else if(k==="calf"&&m){c.bg=Rc(90,102,30,5);c.tip="padh";c.mv=2}
+  else if(k==="cpress"||k==="spress"){if(d.e==="Kablo")c.anc=[70,-3];else c.bg=seat}
+  else if(k==="pcurl")c.bg=Bp("M86 46L110 68",8)+Rc(66,74,30,6);
+  else if(k==="lat"){c.bg=Rc(68,78,26,6)+Rc(94,70,18,6);c.tip="bar";c.anc=[118,-3]}
+  else if(k==="crow"){c.bg=Rc(46,78,22,6)+Bp("M108 62V98",4);c.anc=[150,72]}
+  else if(k==="ccrunch")c.anc=[104,-3];
+  else if(k==="ext"&&m)c.anc=[122,-3];
+  else if(k==="raise"&&m)c.anc=[140,22];
+  else if(k==="squat"&&m)c.bg=Bp("M96 4L82 100",8);
+  else if(k==="hinge"&&m){c.bg=Bp("M86 56L108 70",7)+Bp("M98 64V106",3);c.tip="";c.anc=null;c.st=0}
+  return c}
+var MU={forearm:[["f",0,.05,.95]],biceps:[["u",1,.12,.9]],triceps:[["u",-1,.12,.9]],delt:[["u",0,-.05,.5]],quads:[["th",1,.05,.95]],hams:[["th",-1,.05,.95]],glutes:[["th",-1,-.05,.4],["to",-1,.82,1.05]],calves:[["sh",-1,.05,.7]],chest:[["to",1,.05,.55]],abs:[["to",1,.5,.98]],back:[["to",-1,.08,.7]],traps:[["to",-1,-.05,.3]],lowback:[["to",-1,.62,1]]},
+MN={forearm:"Ön kol",biceps:"Biceps",triceps:"Triceps",delt:"Omuz",quads:"Ön uyluk",hams:"Arka uyluk",glutes:"Kalça",calves:"Baldır",chest:"Göğüs",abs:"Karın",back:"Sırt",traps:"Trapez",lowback:"Alt sırt"},
+LM={sh:[4.8,3,.5,3],th:[7.5,4.8,3,2],to:[10,7.5,3,3],u:[6.2,4,2.2,2],f:[4,2.6,.8,1.8],nk:[3.3,3.3,0,0]};
+function hw(L,t,sd){var m=LM[L],c=Math.max(0,Math.min(1,t));return m[0]+(m[1]-m[0])*c+(sd>0?m[2]:m[3])*Math.sin(Math.PI*c)}
+function nrm(p,q,l){var dx=q[0]-p[0],dy=q[1]-p[1],m=Math.hypot(dx,dy)||1;return[p[0]+dx/m*l,p[1]+dy/m*l]}
+function ik(r,t,a,b,s){var dx=t[0]-r[0],dy=t[1]-r[1],m=Math.hypot(dx,dy)||1,d=Math.min(m,a+b-.02),ux=dx/m,uy=dy/m,x=(d*d+a*a-b*b)/(2*d),h=Math.sqrt(Math.max(a*a-x*x,0));return{j:[r[0]+ux*x-uy*h*s,r[1]+uy*x+ux*h*s],e:[r[0]+ux*d,r[1]+uy*d]}}
+function still(box,d){
+  var k=pat(d.n),Z=PZ[k],A=Z[0],B2=Z[1],c=cfg(d,k),SK="url(#gk)",OL="rgba(25,25,25,.8)",fl=k==="push"?-1:1,
+  cl=function(v,a,b){return Math.max(a,Math.min(b,v))},ds=function(Q,i,j){return Math.hypot(Q[i]-Q[j],Q[i+1]-Q[j+1])},
+  T=cl((ds(A,2,4)+ds(B2,2,4))/2,28,38),LG=cl(Math.max(ds(A,4,8),ds(B2,4,8))*1.04,40,52),AR=cl(Math.max(ds(A,2,12),ds(B2,2,12))*1.03,28,34),
+  sg=function(r,t,q){var dx=t[0]-r[0],dy=t[1]-r[1],m=Math.hypot(dx,dy)||1,v=((q[0]-r[0])*-dy+(q[1]-r[1])*dx)/m;return Math.abs(v)<1.2?0:(v>0?1:-1)},
+  pl=function(Q){return sg([Q[4],Q[5]],[Q[8],Q[9]],[Q[6],Q[7]])},pa=function(Q){return sg([Q[2],Q[3]],[Q[12],Q[13]],[Q[10],Q[11]])},
+  sl=pl(A)||pl(B2)||-1,sa=pa(A)||pa(B2)||1,G=GM[d.n]||{p:[],s:[]},R=[],
+  bgk=(k==="bench"?Rc(44,68,104,5)+Bp("M60 73V106M132 73V106",3):"")+(k==="bridge"?Rc(30,82,34,24):"")+(k==="pull"?Bp("M70 4H130",3):Bp("M8 106H192",2)),
+  st=c.st?[0,1,2,3,4,5].map(function(i){return Rc(170,24+i*9,16,7).replace("#777",i===2?"var(--accent)":"#666")}).join("")+Bp("M178 18V90",2):"",
+  an=c.anc?'<circle cx="'+c.anc[0]+'" cy="'+c.anc[1]+'" r="3.5" fill="#999"/>':"",
+  sk='fill="'+SK+'" stroke="'+OL+'"';
+  G.s.concat(G.p).forEach(function(m){(MU[m]||[]).forEach(function(r){R.push({L:r[0],sd:r[1],a:r[2],b:r[3],p:G.p.indexOf(m)>-1})})});
+  function edge(L,a,b,t0,t1,sd){var dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy)||1,o=[];for(var i=0;i<=7;i++){var t=t0+(t1-t0)*i/7,h=sd?hw(L,t,sd):0;o.push([a[0]+dx*t+dy/l*fl*h*sd,a[1]+dy*t-dx/l*fl*h*sd])}return o}
+  function reg(L,a,b,sd,t0,t1){var p=sd?edge(L,a,b,t0,t1,sd).concat(edge(L,a,b,t1,t0,0)):edge(L,a,b,t0,t1,1).concat(edge(L,a,b,t1,t0,-1));return"M"+p.map(function(q){return q[0].toFixed(1)+" "+q[1].toFixed(1)}).join("L")+"Z"}
+  function fig(P,ox){
+    var Hp=[P[4],P[5]],S=nrm(Hp,[P[2],P[3]],T),Lg=ik(Hp,[P[8],P[9]],LG*.51,LG*.49,sl),Am=ik(S,[P[12],P[13]],AR*.51,AR*.49,sa),Hd=nrm(S,[P[0],P[1]],12),K=Lg.j,An=Lg.e,E=Am.j,Hn=Am.e,
+    SG={sh:[K,An],th:[Hp,K],to:[S,Hp],u:[S,E],f:[E,Hn],nk:[S,Hd]},mp=c.mv===12?Hn:c.mv===8?An:S,
+    o='<g transform="translate('+ox+' 0)">'+bgk+c.bg+st+an+(c.anc?'<path d="M'+c.anc+'L'+mp+'" stroke="#888" stroke-width="1.5" fill="none"/>':"");
+    ["sh","th","to","nk","u","f"].forEach(function(L){o+='<path d="'+reg(L,SG[L][0],SG[L][1],0,-.05,1.05)+'" '+sk+' stroke-width=".8" stroke-linejoin="round"/>'});
+    o+='<path d="'+reg("th",Hp,K,0,-.05,.4)+reg("to",S,Hp,0,.86,1.05)+'" fill="#2b2b2b" stroke="'+OL+'" stroke-width=".6"/>';
+    R.forEach(function(r){o+='<path d="'+reg(r.L,SG[r.L][0],SG[r.L][1],r.sd,r.a,r.b)+'" fill="'+(r.p?"url(#gr)":"url(#go)")+'" opacity="'+(r.p?1:.85)+'" stroke="#6e0b11" stroke-width=".5" stroke-linejoin="round"/>'});
+    return o+'<path d="M-4 -4L2 -4L10 0L10 2L-4 2Z" transform="translate('+An+')" fill="#e8edf2" stroke="'+OL+'" stroke-width=".8"/><g transform="translate('+mp+')">'+(TIP[c.tip]||"")+'</g><rect x="-3.6" y="-3" width="7.2" height="6" rx="2" transform="translate('+Hn+')" '+sk+' stroke-width=".8"/>'
+     +'<g transform="translate('+Hd+') rotate('+Math.atan2(Hd[0]-S[0],S[1]-Hd[1])*180/Math.PI+')"><path d="M0 -8C4.6 -8 6 -3.5 5.2 1C4.6 4.8 2.4 8 0 8C-2.6 8 -4.8 4.8 -5.4 1C-6 -3.5 -4.6 -8 0 -8Z" '+sk+' stroke-width=".8"/><path d="M-5.6 0C-6.8 -9 5.4 -10 5.8 -3C2 -5.5 -2 -4.5 -5.6 0Z" fill="#1a1a1a"/><path d="M5 0L7.6 2.6L5 3.2Z" '+sk+' stroke-width=".6"/></g></g>'}
+  var chip=function(a,col){return a.length?a.map(function(m){return'<span style="background:'+col+';color:#fff;padding:3px 10px;border-radius:12px;font-size:.8rem;margin:2px 5px 2px 0;display:inline-block">'+MN[m]+'</span>'}).join(""):'<span class="note">—</span>'},
+  tx='font-size="7" text-anchor="middle" fill="currentColor" opacity=".65"';
+  box.style.cssText="border:2px solid var(--accent);border-radius:8px;background:#f4f4f4;color:#444;overflow:hidden";
+  box.innerHTML='<svg viewBox="0 -4 400 128" style="display:block;width:100%;height:auto" role="img" aria-label="'+esc(d.n)+': başlangıç ve bitiş pozisyonu, çalışan kaslar kırmızı">'+'<defs><radialGradient id="gk" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#d4d4d4"/><stop offset=".6" stop-color="#9a9a9a"/><stop offset="1" stop-color="#5f5f5f"/></radialGradient><radialGradient id="gr" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#f0464b"/><stop offset=".6" stop-color="#c3161d"/><stop offset="1" stop-color="#7d0d12"/></radialGradient><radialGradient id="go" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#ffb066"/><stop offset=".6" stop-color="#ee7a2a"/><stop offset="1" stop-color="#a84a10"/></radialGradient></defs>'+fig(A,0)+fig(B2,200)+'<path d="M200 0V112" stroke="#888" stroke-dasharray="3 3" opacity=".4"/><text x="100" y="119" '+tx+'>Başlangıç</text><text x="300" y="119" '+tx+'>Bitiş</text></svg>'
+   +'<div style="padding:8px 12px 10px;border-top:1px solid rgba(128,128,128,.3)"><div><b style="color:#e11d2a">Ana kas:</b> '+chip(G.p,"#e11d2a")+'</div><div><b style="color:#ff8a3d">Yardımcı kas:</b> '+chip(G.s,"#ef7a28")+'</div></div>';
+}
+function logHtml(n){
+  var d=D.find(function(x){return x.n===n}),L=(U.log&&U.log[n])||[],m=/(\d+)–(\d+)\s*tekrar/.exec(d.r),top=m?+m[2]:0,s="";
+  if(L.length){var l=L[L.length-1];s='<p class="note"><b>Öneri:</b> '+(top&&l.r>=top?"Hedef tekrara ulaştın; bir sonraki antrenmanda ağırlığı 2,5 kg artır.":"Aynı ağırlıkla tekrarı artırmaya çalış"+(top?" (hedef "+top+").":"."))+'</p><ul>'+L.slice(-5).reverse().map(function(x){return"<li>"+x.d+": "+x.k+" kg × "+x.r+"</li>"}).join("")+'</ul>'}
+  return s}
+function logUI(n){
+  if(!U)return'<h4>Antrenman günlüğü</h4><p class="note">Ağırlığını kaydetmek için giriş yap.</p>';
+  return'<h4>Antrenman günlüğü</h4><div class="form" style="margin:0 0 8px"><label>Ağırlık (kg)<input id="lgk" type="number" step="0.5" min="0" inputmode="decimal"></label><label>Tekrar<input id="lgr" type="number" min="1" inputmode="numeric"></label></div><button class="btn" data-lg="'+esc(n)+'">Kaydet</button> <span class="note" id="lgm"></span><div id="lgbox">'+logHtml(n)+'</div>'}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-lg]");if(!b)return;var n=b.dataset.lg,kg=parseFloat($("lgk").value.replace(",",".")),r=+$("lgr").value;
+  if(!(kg>=0)||!(r>0)){$("lgm").textContent="Ağırlık ve tekrar gir.";return}
+  U.log=U.log||{};(U.log[n]=U.log[n]||[]).push({d:new Date().toLocaleDateString("tr-TR"),k:kg,r:r});persist();$("lgm").textContent="";$("lgbox").innerHTML=logHtml(n)});
+var _open=open;open=function(i){_open(i);var d=D[i],v=$("dbody").querySelector(".video");
+  if(v&&!d.v){var bx=document.createElement("div");v.replaceWith(bx);still(bx,d)}
+  $("dbody").insertAdjacentHTML("beforeend",logUI(d.n))};
+var _calc=calc;calc=function(){_calc();var r=$("dres");if(!PL||!r.querySelector(".meal"))return;
+  var M=[["Kahvaltı",.25,"3 yumurtalı omlet, tam buğday ekmeği, süzme peynir ya da labne, zeytin, domates. İçecek: çay ya da sütlü menengiç (menengiç kafeinsizdir)."],["Antrenman öncesi (60–90 dk önce)",.15,"Pirinç unu lapası (Cream of Rice): 40–60 g pirinç unu, süt ya da su, bal ve muz; kolay sindirilir. Antrenmandan 30–60 dk önce kahve (kafein). Kreatin 3–5 g (saati fark etmez). L-karnitin isteğe bağlı, kanıtı sınırlı: 2 g, karbonhidratlı öğünle."],["Antrenman sonrası",.25,"1 ölçek whey (20–30 g), ardından 1–2 saat içinde tavuk ya da hindi, pilav ya da bulgur, salata."],["Pratik ara öğün",.10,"Ton balıklı sandviç: süzme yoğurt ya da labne, ton balığı, tam buğday ekmeği, yeşillik. Protein yüksek, taşıması kolay."],["Akşam",.25,"Izgara et, tavuk ya da balık, sebze yemeği, yoğurt; mercimek ya da nohutla desteklenebilir."]];
+  r.querySelectorAll(".meal").forEach(function(m){m.remove()});
+  r.querySelector("p.note").insertAdjacentHTML("beforebegin",M.map(function(m){return'<div class="meal"><h4>'+m[0]+', yaklaşık '+Math.round(PL.kcal*m[1]/10)*10+' kcal</h4><span class="note">'+m[2]+'</span></div>'}).join(""))};
+var _mk=mkplan;mkplan=function(){_mk();var n=+$("pn").value,ds=document.querySelectorAll("#pres .day:not(.rest)"),gi=D.findIndex(function(x){return x.n==="Bilek curl"}),pi=D.findIndex(function(x){return x.n==="Pirinç kovası"});
+  ds.forEach(function(d,j){if(j===1||j===3)d.insertAdjacentHTML("beforeend",'<p class="note" style="margin:8px 0 0">Kardiyo: antrenman sonrası 20 dk eğimli koşu bandı (%8–12 eğim, 5–6 km/s tempolu yürüyüş).</p>');
+    if(j===ds.length-1)d.insertAdjacentHTML("beforeend",'<p class="note" style="margin:8px 0 0">Ön kol ve tutuş: <button class="lk" data-o="'+gi+'">Bilek curl</button> ve <button class="lk" data-o="'+pi+'">Pirinç kovası</button></p>')});
+  if(n===5)$("pres").insertAdjacentHTML("beforeend",'<p class="note" style="grid-column:1/-1">5 gün için hipertrofi odaklı İtiş–Çekiş–Bacak–Üst–Alt (PPL-UL) düzeni önerilir; kas gruplarını buna göre seç.</p>')};
+drawMap("home");homeEx();drawMap("plan");mkplan();
+nav();
+tiles();list();
+</script>
+
+</body></html>
